@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "id": "brief-2026-11-28",
- "date": "2026-11-28",
- "generatedAt": "2026-11-28T07:16:23.809212+00:00",
- "snapshotUtc": "2026-11-28 07:16",
- "snapshotNote": "weekend snapshot, 02:16 ET · US prices = Nov 27 post-close; crypto live",
+ "id": "brief-2026-11-29",
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T11:38:59.281412+00:00",
+ "snapshotUtc": "2026-11-29 11:38",
+ "snapshotNote": "weekend snapshot, 06:38 ET · US prices = Nov 27 post-close; crypto live",
  "regime": {
   "breadthScore": 32.8,
   "breadthZone": "Weakening",
-  "equityExposure": "40–60%",
-  "cryptoScore": "–",
-  "cryptoZone": "degraded (regime skill timed out, collector read only)"
+  "equityExposure": "40-60%",
+  "cryptoScore": 35.6,
+  "cryptoZone": "RISK_OFF"
  },
  "kpis": [
   {
@@ -41,41 +41,41 @@
   {
    "label": "Market breadth",
    "value": "32.8 / 100",
-   "sub": "Weakening — equity exposure band 40–60%"
+   "sub": "Weakening — equity exposure band 40-60%"
   },
   {
    "label": "Crypto regime",
-   "value": "– / 100",
-   "sub": "degraded (regime skill timed out, collector read only) — 5/6 components"
+   "value": "35.6 / 100",
+   "sub": "RISK_OFF — 5/6 components"
   },
   {
    "label": "BTC",
-   "value": "$59,571",
-   "sub": "-3.5% 24h / +7.2% 7d"
+   "value": "$58,932",
+   "sub": "-0.4% 24h / -4.3% 7d"
   }
  ],
- "posture": "Breadth is the binding constraint: the market-breadth model scores 32.8/100 in the Weakening zone, implying a 40–60% equity-exposure band. Friday's rally was impressive — S&P 500 +1.6%, the best week in over a year — yet the S&P 500, Nasdaq and Russell 2000 all closed below both their 50- and 200-day averages, and only 14 of the collector's 75-stock universe trade above the 50-day (28 above the 200-day). VIX at 23.81 is down ~34% from its Nov 20 peak of 35.89 but still sits above its 50-day (19.43) and 200-day (18.83) averages. With a December 8–9 hike ~97% priced and the 10-year at 4.94%, treat this as a relief bounce inside a corrective regime until breadth repairs. (Crypto-regime skill timed out on CoinGecko throttling; the crypto read below is collector-only and degraded.)",
- "sentiment": "Relief-driven and fragile: the broad half-day rally says the AI-unwind panic phase is exhausting, but hot inflation, a near-certain December hike and record bitcoin ETF outflows cap conviction. Positioning stays cautious into the Dec 4 payrolls → Dec 8–9 FOMC → Dec 10 CPI gauntlet.",
+ "posture": "Corrective repair, not a new uptrend. Friday's +1.6% lifted the S&P 500 to its best week since April 2025, but the index is still ~6.7% below its October 6 record, only 19% of the 75-name universe sits above its 50-day average (37% above the 200-day), and the breadth composite reads 32.8/100 - Weakening zone, 40-60% equity exposure band. VIX at 23.81 has eased from the 35.9 panic but stays elevated, while a December 8-9 Fed hike is ~97% priced and Nvidia's leadership remains in question after its accounting-driven drawdown - so the bounce looks like oversold short-covering after deleveraging. Crypto corroborates the defensive tone: regime RISK_OFF at 35.6/100 with BTC 39% off its 1-year high. Stance: stay inside the 40-60% band, favor power/utilities and the cash sleeve over high-beta AI until breadth confirms; December payrolls (Dec 4), the FOMC (Dec 8-9) and CPI (Dec 10) are the gates.",
+ "sentiment": "Cautiously repairing: relief buying met thin holiday liquidity, but narrow leadership (NVDA lagged the rally, BTC stayed under $60k) and a likely December hike keep conviction low.",
  "news": [
   {
-   "text": "Friday closed sharply higher: S&P 500 +1.6% to 7,297.49, Nasdaq +2.3% and Dow +1.2% in the post-Thanksgiving half session — the best week in over a year (S&P +5.6% weekly) after the Nov 20 AI-unwind low.",
-   "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2"
+   "text": "S&P 500 +1.6% Friday sealed its best week since April 2025 (S&P +5.6%, Nasdaq +6.7%), yet the index remains ~7% below its Oct 6 record - a rebound inside a correction.",
+   "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-november-29"
   },
   {
-   "text": "The week's spark: Jensen Huang's reinstatement as Nvidia CEO sent NVDA +31% on Monday — the S&P's best day since April 2025; Nvidia led only +0.8% on Friday, so the bounce leadership is rotating into semis breadth (Micron +7.6%, Marvell +7.3%).",
-   "url": "https://spectrumnews1.com/ca/la/business/2026/11/27/stocks-rally-wall-street-best-week-in-over-a-year"
+   "text": "VIX fell ~30% this week to ~24 from the 35.9 panic peak; the move is being read as oversold short-covering after deleveraging, not a trend reversal.",
+   "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-november-29"
   },
   {
-   "text": "Rate backdrop stays hostile: markets price ~97–99% odds of a 25bp hike at the Dec 8–9 FOMC; October PCE headline ~3.8% / core ~3.2% y/y; the 10-year is at 4.94% and Chairman Warsh resists forward guidance.",
-   "url": "https://www.okx.com/en-us/orbit/insight/inflation-heating-up-economy-resilient-feds-december-rate-hike-expectations-strengthen-again-the-ones-who-hurt-first-from-a-real-rate-hike-arent-crypto-holders-but-those-who-borrowed-money-to-chase-highs-93934335534848"
+   "text": "Nvidia lagged the rally (+0.9% Friday) as governance questions persist after Q3 revenue doubled to $115.8B and the board ruled out a Jensen Huang return.",
+   "url": "https://markets.businessinsider.com/news/stocks/nvidia-stock-rises-after-earnings-but-board-rules-out-jensen-huang-s-return-1036778369"
   },
   {
-   "text": "Crypto: BTC bounced ~7% over the week to defend the $60k zone (collector: $59,571) after the Nov 20 crash, but November US spot-bitcoin-ETF outflows reached ~$5.4B — the largest month on record — and total crypto market cap is down ~22% on the month.",
-   "url": "https://www.crypto-finance.com/market-deep-dive-waiting-for-the-release-valve/"
+   "text": "Bitcoin stayed below $60k (~$59k) and decoupled from the equity bounce; ETF flows and derivatives deleveraging are cited as the drag.",
+   "url": "https://www.stheadline.com/stock-market/3641981/%E7%BE%8E%E8%82%A1%E6%97%A5%E8%AA%8C%E9%BB%91%E4%BA%94%E8%B3%87%E9%87%91%E8%B6%81%E4%BD%8E%E6%8E%83%E8%B2%A8-%E7%B4%8D%E6%8C%87%E5%85%A8%E5%91%A8%E5%8D%877-%E5%B7%B4%E8%A5%BF%E6%A6%82%E5%BF%B5%E8%82%A1%E7%86%B1%E7%82%92"
   },
   {
-   "text": "AI-capex scrutiny persists: November is still tracking as the worst November since 2008 despite the rebound week; Anthropic's IPO traded +11% at $91.88, above its $83 offer, the first frontier-lab listing.",
-   "url": "https://markets.businessinsider.com/news/stocks/u-s-market-closes-sharply-higher-to-end-volatile-week-on-wall-street-1036806551"
+   "text": "Fed FOMC Dec 8-9: a quarter-point hike is ~97% priced, with November payrolls (Dec 4) and CPI (Dec 10) as the gates; 10Y Treasury yield ~4.94%.",
+   "url": "https://www.boursorama.com/bourse/actualites/take-five-un-mois-de-decembre-inoubliable-710ef1ad17cc5e4c68c71247439eece7"
   }
  ],
  "tables": [
@@ -691,7 +691,7 @@
   {
    "id": "bonds",
    "title": "Bonds — top 20 by 3-month return",
-   "note": "The 10-year at 4.94% with a December hike ~97% priced makes duration the weak spot: 3-month averages run −1.81% for long-duration (TLT/IEF/LQD) versus −0.11% for short/cash (SHY/BIL/SGOV/FLOT). The bottom of this ranking is credit, not duration — PCY −4.6%, JNK −4.2%, EMB −4.0% over 3M as spreads widen, while T-bills (BIL/SGOV) sit at +0.02%.",
+   "note": "Rates remain the dominant risk: the 10Y sits at 4.94% with a December hike ~97% priced, and every bond sleeve in the list is negative over three months - long duration TLT -1.9%, high yield HYG -3.9%, EMB -4.0% - while T-bills SGOV/BIL sit flat at +0.0%. The past month's yield pullback did lift intermediate Treasuries (IEF +0.9%), so a dovish Fed surprise is the main upside catalyst; until then, short duration and credit quality carry the sleeve.",
    "columns": [
     "#",
     "Ticker",
@@ -866,7 +866,7 @@
   {
    "id": "crypto",
    "title": "Crypto — top 20 by market cap",
-   "note": "BTC $59,571: +7.2% over 7d but −25.5% over 30d and −34.8% over 1y — a sharp bounce inside a deep downtrend, with November spot-ETF outflows of ~$5.4B (largest ever) the dominant marginal seller.",
+   "note": "Bitcoin at $58.9k is 39% below its 1-year high, 0% of the top-20 coins are positive over 30 days, only 5% of tracked alts hold their 200-day average, and funding is mildly negative (-3.5% annualized) - RISK_OFF (35.6/100): trend damaged, breadth near zero, no capitulation signal yet.",
    "columns": [
     "Symbol",
     "Name",
@@ -882,222 +882,222 @@
     [
      "BTC",
      "Bitcoin",
-     "$59,571.00",
-     "-3.5%",
-     "+7.2%",
-     "-25.5%",
-     "-16.6%",
-     "-34.8%",
-     "$1.20T"
+     "$58,932.00",
+     "-0.4%",
+     "-4.3%",
+     "-24.7%",
+     "-11.4%",
+     "-35.5%",
+     "$1.19T"
     ],
     [
      "ETH",
      "Ethereum",
-     "$1,651.50",
-     "-4.7%",
-     "+6.3%",
-     "-28.6%",
-     "-17.6%",
-     "-45.2%",
-     "$201.9B"
+     "$1,629.18",
+     "-0.9%",
+     "-6.0%",
+     "-27.5%",
+     "-11.9%",
+     "-46.3%",
+     "$199.2B"
     ],
     [
      "BNB",
      "BNB",
-     "$550.31",
-     "-2.7%",
-     "+8.4%",
-     "-26.8%",
-     "-20.5%",
-     "-38.3%",
-     "$72.4B"
+     "$545.31",
+     "-0.8%",
+     "-2.3%",
+     "-22.8%",
+     "-15.9%",
+     "-38.5%",
+     "$71.7B"
     ],
     [
      "XRP",
      "XRP",
-     "$0.944876",
-     "-3.1%",
-     "+8.6%",
-     "-27.1%",
-     "-27.1%",
-     "-57.3%",
-     "$60.0B"
+     "$0.922568",
+     "-1.6%",
+     "-2.1%",
+     "-26.9%",
+     "-23.5%",
+     "-58.1%",
+     "$58.6B"
     ],
     [
      "SOL",
      "Solana",
-     "$71.13",
-     "-2.5%",
-     "+9.3%",
-     "-28.8%",
-     "-12.4%",
-     "-49.1%",
-     "$42.1B"
-    ],
-    [
-     "TRX",
-     "TRON",
-     "$0.300193",
-     "-1.7%",
-     "+0.5%",
-     "-9.3%",
-     "-12.5%",
-     "+6.7%",
-     "$28.5B"
+     "$70.15",
+     "-1.0%",
+     "-1.9%",
+     "-28.3%",
+     "-5.0%",
+     "-49.3%",
+     "$41.6B"
     ],
     [
      "FIGR_HELOC",
      "Figure Heloc",
-     "$1.00",
-     "-5.6%",
-     "-2.0%",
-     "-2.4%",
-     "≈-2.4%",
-     "-3.9%",
-     "$27.6B"
+     "$1.06",
+     "–",
+     "-0.6%",
+     "+3.1%",
+     "≈+2.4%",
+     "+2.2%",
+     "$29.2B"
+    ],
+    [
+     "TRX",
+     "TRON",
+     "$0.297749",
+     "-1.0%",
+     "-2.8%",
+     "-11.0%",
+     "-10.6%",
+     "+6.1%",
+     "$28.3B"
     ],
     [
      "HYPE",
      "Hyperliquid",
-     "$63.75",
-     "-3.6%",
-     "+12.8%",
-     "-19.7%",
-     "≈+54.1%",
-     "+81.1%",
-     "$15.1B"
+     "$62.21",
+     "-0.6%",
+     "-1.2%",
+     "-33.0%",
+     "≈+53.6%",
+     "+73.2%",
+     "$14.8B"
     ],
     [
      "ZEC",
      "Zcash",
-     "$740.87",
-     "-1.2%",
-     "+7.0%",
-     "-40.8%",
-     "+35.9%",
-     "+55.7%",
-     "$12.6B"
+     "$708.60",
+     "-2.2%",
+     "-13.6%",
+     "-44.8%",
+     "+17.4%",
+     "+47.6%",
+     "$12.1B"
     ],
     [
      "DOGE",
      "Dogecoin",
-     "$0.056868",
-     "-2.2%",
-     "+10.7%",
-     "-27.5%",
-     "-43.6%",
-     "-62.3%",
-     "$8.9B"
+     "$0.055919",
+     "-1.5%",
+     "-0.0%",
+     "-26.3%",
+     "-39.4%",
+     "-62.8%",
+     "$8.8B"
     ],
     [
      "LEO",
      "LEO Token",
-     "$9.04",
-     "-0.3%",
-     "-0.6%",
-     "-4.3%",
-     "-9.7%",
-     "-7.8%",
-     "$8.3B"
+     "$9.15",
+     "+1.1%",
+     "-0.2%",
+     "-2.8%",
+     "-9.1%",
+     "-6.6%",
+     "$8.4B"
     ],
     [
      "XMR",
      "Monero",
-     "$426.94",
-     "-8.8%",
-     "+0.4%",
-     "-27.3%",
-     "+24.1%",
-     "+5.9%",
+     "$425.68",
+     "-0.7%",
+     "-13.1%",
+     "-28.9%",
+     "+30.3%",
+     "+1.8%",
      "$8.0B"
     ],
     [
      "WBT",
      "WhiteBIT Coin",
-     "$59.91",
-     "-3.8%",
-     "+11.0%",
-     "-22.0%",
-     "+14.0%",
-     "+0.8%",
-     "$7.1B"
+     "$59.25",
+     "-0.5%",
+     "+0.5%",
+     "-20.9%",
+     "+21.1%",
+     "+0.3%",
+     "$7.0B"
     ],
     [
      "LINK",
      "Chainlink",
-     "$9.14",
-     "-4.6%",
-     "+13.7%",
-     "-20.5%",
-     "+1.0%",
-     "-31.2%",
+     "$9.15",
+     "-0.1%",
+     "+3.4%",
+     "-17.9%",
+     "+9.9%",
+     "-30.7%",
      "$7.0B"
     ],
     [
      "ADA",
      "Cardano",
-     "$0.146557",
-     "-4.4%",
-     "+8.7%",
-     "-26.5%",
-     "-36.5%",
-     "-65.7%",
-     "$5.5B"
+     "$0.141579",
+     "-3.2%",
+     "-3.8%",
+     "-27.0%",
+     "-33.2%",
+     "-66.2%",
+     "$5.3B"
     ],
     [
      "XLM",
      "Stellar",
-     "$0.124582",
-     "-3.9%",
-     "+3.1%",
-     "-26.3%",
-     "-48.6%",
-     "-50.9%",
-     "$4.4B"
+     "$0.121041",
+     "-2.1%",
+     "-7.2%",
+     "-26.9%",
+     "-45.3%",
+     "-52.3%",
+     "$4.3B"
     ],
     [
      "BCH",
      "Bitcoin Cash",
-     "$207.26",
-     "-2.7%",
-     "+14.5%",
-     "-26.0%",
-     "-29.4%",
-     "-61.1%",
-     "$4.2B"
+     "$204.35",
+     "-1.0%",
+     "+2.1%",
+     "-27.5%",
+     "-23.7%",
+     "-61.6%",
+     "$4.1B"
     ],
     [
      "NEAR",
      "NEAR Protocol",
-     "$3.04",
-     "-2.1%",
-     "+17.6%",
-     "-32.3%",
-     "+15.4%",
-     "+60.9%",
-     "$4.0B"
+     "$2.90",
+     "-3.4%",
+     "-2.9%",
+     "-34.5%",
+     "+10.9%",
+     "+52.5%",
+     "$3.8B"
     ],
     [
      "LTC",
      "Litecoin",
-     "$44.16",
-     "-0.2%",
-     "+16.3%",
-     "-23.2%",
-     "-13.1%",
-     "-48.0%",
-     "$3.4B"
+     "$43.01",
+     "-2.1%",
+     "+7.6%",
+     "-22.5%",
+     "-8.1%",
+     "-49.2%",
+     "$3.3B"
     ],
     [
-     "CC",
-     "Canton",
-     "$0.075104",
-     "-1.6%",
-     "+4.4%",
-     "-22.3%",
-     "≈-53.5%",
-     "-14.3%",
-     "$3.0B"
+     "XAUT",
+     "Tether Gold",
+     "$3,640.58",
+     "-0.2%",
+     "+2.6%",
+     "-8.7%",
+     "-18.1%",
+     "-13.5%",
+     "$2.9B"
     ]
    ]
   }
