@@ -1,7 +1,12 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-24T07:09:05Z",
+ "updatedAt": "2026-11-29T12:01:29Z",
  "events": [
+  {
+   "date": "2026-11-29",
+   "id": "events-2026-11-29",
+   "title": "Events alert \u2014 2026-11-29"
+  },
   {
    "date": "2026-11-24",
    "id": "events-2026-11-24",
