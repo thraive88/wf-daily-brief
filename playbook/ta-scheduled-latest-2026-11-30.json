@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "playbook-ta-2026-11-30",
+ "date": "2026-11-30",
+ "title": "Buy list TradingAgents verdicts — 2026-11-30",
+ "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Underweight on Rheinmetall (RHM.DE) for 2026-11-30 — a disagreement with the buy list. The Nov 5 gap from 1,003.4 to 841.5 on 1.10M shares (vs a 100–200k norm) stands as a volume-confirmed institutional distribution event, the 200-SMA is falling every session (1,258 → 1,174) with price ~32.6% below it, and the downside path to 693/623 is an ~21% air pocket against ~8% to the 806.97 pivot. The plan is to trim roughly one-third into the 807–820 zone (not at market), hold a core of about one-third original weight, use a close below the 764 10-EMA as the soft reduction trigger ahead of the absolute 725 hard stop, and only treat any long as a ≤0.5x-size trade above 806.97 on >300k volume; the rating re-underwrites upward only on a close above 920 with 990 as confirmation.",
+ "tags": [
+  "tradingagents",
+  "buy-list"
+ ],
+ "sections": [
+  {
+   "heading": "Verdicts side by side",
+   "table": {
+    "columns": [
+     "Verdict",
+     "Ticker",
+     "TradingAgents",
+     "Agreement",
+     "Key point"
+    ],
+    "rows": [
+     [
+      "BUY LIST",
+      "RHM.DE",
+      "UNDERWEIGHT",
+      "Disagree",
+      "Trim roughly one-third of the position into the 807–820 zone rather than at market; do not add at current levels. Take the retained core down to about one-third of original weight. Soft reduction trigger: daily close below the 10 EMA at 764; absolute hard stop 725 — but stops are theoretical here given the Nov 5 gap (1,003.4 → 841.5 on 1.10M shares, vs a 100–200k norm), so size for survivability. Any tactical long is capped at 0.5x normal size, requires a confirmed daily close above 806.97 on >300k volume, targets 855–880, and is a trade, not a position. Re-underwrite upward only on a close above 920 (50-SMA/supply wall), with 990 as confirmation. Price target 725, horizon 3–6 months."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "How the agent reasoned",
+   "body": "The bearish case carried the debate on the load-bearing evidence: the Nov 5 distribution gap is the standalone, volume-confirmed event (not the June gap), the falling 200-SMA (~32.6% above price) and ~1,000 unfilled supply cap the reward, and the payoff is asymmetric against holders — roughly +8% to the 806.97 pivot and +16% to the 919.96 50-SMA wall versus a 725 break opening 693 and then the 623 Bollinger lower, a ~21% air pocket in a name with a 4.9% daily ATR. The conservative analyst's strongest point was that a 725 stop is theoretical in a stock that has gapped twice this year, so the neutral analyst's 764-close soft trigger is the operational fix. Both camps also marked this down from Sell: the 10 EMA was reclaimed at 764, 11-27 volume expanded to 347k, ATR contracted from 48 to 39 and RSI recovered off 21.88 — so a naked short into this volatility with a dividend/structural backstop is poor risk-reward. The judge split the difference at roughly one-third core weight, and noted the bull's rearmament floor remains an unverified narrative with no fundamentals report in the market-only configuration — backlog, margin trend and FY guidance must be produced before any upgrade above Hold."
+  },
+  {
+   "heading": "Limits",
+   "body": "Market-analyst-only configuration (no news, social or fundamentals analysts — the fundamentals floor is unverifiable in this run), DeepSeek deepseek-chat, one debate round and one risk round. Output is LLM-generated: verify every level and figure against live charts before acting. The mapping from TradingAgents ratings to the buy-list agree/partial/disagree scale is ours, not the model's."
+  }
+ ],
+ "sources": []
+}
