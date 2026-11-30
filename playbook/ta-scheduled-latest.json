@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "id": "playbook-ta-2026-11-27",
- "date": "2026-11-27",
- "title": "Buy list TradingAgents verdicts — 2026-11-27",
- "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Hold on Eaton (ETN) for 2026-11-27 — a partial agreement with the buy list. At $325.92 ETN sits below its 10-EMA ($331), 50-SMA ($386) and rolling-over 200-SMA ($394) with a death cross in place, and the Nov 23 pop to $336.34 was rejected back to $319 as a confirmed lower high; sell days at 6.0–6.6M shares against a 1.30M holiday bounce confirm distribution. But the pace of decline is decelerating (MACD histogram compressed −6.56 → −0.54, RSI off 31.5 to 40.7, ATR cooled from $19.67 to $18.06), and at ~5.5% daily ATR the $305 stop and $344 target are the same day's noise — so only position size is a real control. The plan is to maintain exposure with no adds and no short at $325.92, hard invalidation at $305, and let a volume-confirmed (>3M) close above the $337 VWMA decide: hold-and-let-run toward $344 and $353–358, or trim into a weak-volume rejection; a $305 break on expanding volume steps down toward Underweight.",
+ "id": "playbook-ta-2026-11-30",
+ "date": "2026-11-30",
+ "title": "Buy list TradingAgents verdicts — 2026-11-30",
+ "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Underweight on Rheinmetall (RHM.DE) for 2026-11-30 — a disagreement with the buy list. The Nov 5 gap from 1,003.4 to 841.5 on 1.10M shares (vs a 100–200k norm) stands as a volume-confirmed institutional distribution event, the 200-SMA is falling every session (1,258 → 1,174) with price ~32.6% below it, and the downside path to 693/623 is an ~21% air pocket against ~8% to the 806.97 pivot. The plan is to trim roughly one-third into the 807–820 zone (not at market), hold a core of about one-third original weight, use a close below the 764 10-EMA as the soft reduction trigger ahead of the absolute 725 hard stop, and only treat any long as a ≤0.5x-size trade above 806.97 on >300k volume; the rating re-underwrites upward only on a close above 920 with 990 as confirmation.",
  "tags": [
   "tradingagents",
   "buy-list"
@@ -22,21 +22,21 @@
     "rows": [
      [
       "BUY LIST",
-      "ETN",
-      "HOLD",
-      "Partial",
-      "Hold at $325.92. Maintain existing exposure; do not add and do not short at market. Hard invalidation $305 (rising Bollinger lower band $305.18, just under the Nov 20 $311.33 low); size so the ~$18 daily ATR (5.5%) is survivable, since at this volatility the $305 stop and $344 target are one day's range. Decision point is the $337 VWMA: a volume-confirmed (>3M shares) daily close above it earns a hold-and-let-run toward $344 and $353–358; a weak-volume rejection means trim then, not before. A $305 break on expanding volume steps the stance down toward Underweight. Price target $344, horizon 3–6 months."
+      "RHM.DE",
+      "UNDERWEIGHT",
+      "Disagree",
+      "Trim roughly one-third of the position into the 807–820 zone rather than at market; do not add at current levels. Take the retained core down to about one-third of original weight. Soft reduction trigger: daily close below the 10 EMA at 764; absolute hard stop 725 — but stops are theoretical here given the Nov 5 gap (1,003.4 → 841.5 on 1.10M shares, vs a 100–200k norm), so size for survivability. Any tactical long is capped at 0.5x normal size, requires a confirmed daily close above 806.97 on >300k volume, targets 855–880, and is a trade, not a position. Re-underwrite upward only on a close above 920 (50-SMA/supply wall), with 990 as confirmation. Price target 725, horizon 3–6 months."
      ]
     ]
    }
   },
   {
    "heading": "How the agent reasoned",
-   "body": "The trader's read was structurally bearish — sub-10-EMA/50/200 stack with a rolling-over long-term average, death cross, a confirmed lower high off $336.34, and unambiguous volume distribution — but, with no fundamental impairment established, not bearish enough to sell. In the bull/bear debate the bear carried the fact set while the aggressive analyst's 'discounted quality entry' claim was exposed as value inferred from the absence of data (market-only configuration, no fundamentals or valuation), and his own concession of adding nothing was the tell. The conservative analyst's trim-into-$337 was rejected as self-defeating — selling at the exact level he said has rejected price twice, while remaining exposed to the gap-prone $305 downside — and his 6% protected-downside claim failed in a 5.5% ATR regime. The neutral analyst's volatility point decided it: with an $18 daily range, $305 downside and $344 upside are both noise, so only sizing and a defined invalidation matter. The portfolio manager settled on Hold — not Underweight because the franchise is unproven-impaired and MACD/RSI/ATR deceleration is real, not Overweight because the burden of proof to reclaim $337 on volume and hold $344 has not been met — with the $337 volume test as the pre-committed decision point."
+   "body": "The bearish case carried the debate on the load-bearing evidence: the Nov 5 distribution gap is the standalone, volume-confirmed event (not the June gap), the falling 200-SMA (~32.6% above price) and ~1,000 unfilled supply cap the reward, and the payoff is asymmetric against holders — roughly +8% to the 806.97 pivot and +16% to the 919.96 50-SMA wall versus a 725 break opening 693 and then the 623 Bollinger lower, a ~21% air pocket in a name with a 4.9% daily ATR. The conservative analyst's strongest point was that a 725 stop is theoretical in a stock that has gapped twice this year, so the neutral analyst's 764-close soft trigger is the operational fix. Both camps also marked this down from Sell: the 10 EMA was reclaimed at 764, 11-27 volume expanded to 347k, ATR contracted from 48 to 39 and RSI recovered off 21.88 — so a naked short into this volatility with a dividend/structural backstop is poor risk-reward. The judge split the difference at roughly one-third core weight, and noted the bull's rearmament floor remains an unverified narrative with no fundamentals report in the market-only configuration — backlog, margin trend and FY guidance must be produced before any upgrade above Hold."
   },
   {
    "heading": "Limits",
-   "body": "Market-analyst-only configuration (no news, social or fundamentals analysts) on DeepSeek deepseek-chat, one debate round and one risk round; LLM output — verify prices and levels against your own data before acting. The BUY LIST / HOLD agreement mapping (Buy/Overweight = Agree, Hold = Partial, Sell/Underweight = Disagree) is ours, not the model's. Single verdicts on identical settings have flipped before (HAG.DE SELL → HOLD on 2026-10-31); treat the triggers as the deliverable, not the word."
+   "body": "Market-analyst-only configuration (no news, social or fundamentals analysts — the fundamentals floor is unverifiable in this run), DeepSeek deepseek-chat, one debate round and one risk round. Output is LLM-generated: verify every level and figure against live charts before acting. The mapping from TradingAgents ratings to the buy-list agree/partial/disagree scale is ours, not the model's."
   }
  ],
  "sources": []
