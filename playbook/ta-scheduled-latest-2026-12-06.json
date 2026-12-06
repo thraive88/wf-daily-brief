@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "playbook-ta-2026-12-06",
+ "date": "2026-12-06",
+ "title": "Buy list TradingAgents verdicts — 2026-12-06",
+ "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Overweight on Thales (HO.PA) for 2026-12-06 — the first constructive verdict in weeks and agreement with the buy list. The agent reads a regime shift rather than a bounce: HO.PA broke its sequence of lower highs and reclaimed the €236.29 200-SMA on the largest directional up-volume in the sample (569,831 shares on 12-03), with MACD crossing signal, zero and widening (2.84 → 4.60 → 6.06) and a rising VWMA (230.86 → 237.99 across four sessions). The plan does not chase the stretched ~€260 spot (RSI 75.9, above the upper Bollinger band): it buys a reordered value ladder with the largest slug at the €237–240 200-SMA/VWMA confluence, hard stop €234.50 on a daily close below €236, at ~110% of standard single-name weight until the 50/200 golden cross prints.",
+ "tags": [
+  "tradingagents",
+  "buy-list"
+ ],
+ "sections": [
+  {
+   "heading": "Verdicts side by side",
+   "table": {
+    "columns": [
+     "Verdict",
+     "Ticker",
+     "TradingAgents",
+     "Agreement",
+     "Key point"
+    ],
+    "rows": [
+     [
+      "BUY LIST",
+      "HO.PA",
+      "OVERWEIGHT",
+      "Agree",
+      "Overweight but only via a staged value ladder, never near spot: 30% at €248–252 (cap €250), 35% at €243–246 (10 EMA), 35% at €237–240 (200-SMA/VWMA confluence €236.29/€237.99) or on a daily close >€264 with elevated volume. ~110% of standard single-name weight until the 50/200 golden cross prints, then 125%. Hard stop €234.50 on a daily close below €236 — a confluence, not a floor (nearest validated pivot €222.42; €12 intraday moves are routine here). Trim a third on MACD histogram rollover, bearish RSI divergence, close below the 10 EMA on above-average volume, or rejection at €263–264. Partials at €263–264 and €270.71–273.15; horizon 6–18 months."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "How the agent reasoned",
+   "body": "The aggressive analyst won the directional argument and the conservative analyst won the sizing argument, with the neutral analyst holding both to the arithmetic: HO.PA broke its lower-high sequence (€248.21 → €237.36 → €232.78) and reclaimed the 200-SMA on 569,831 shares of directional up-volume (12-03), with a widening MACD (2.84 → 4.60 → 6.06), expanding histogram (+3.58) and VWMA dragged up to €237.99 — a regime-shift profile that a bounce thesis cannot explain. But the trader's top-down 125% overweight put 40% of the position at €248–252, only €8–12 under a €260 spot and €12–15 above the 10 EMA — the largest slug at the least favorable price — while ATR was itself expanding 19% (5.35 → 6.37) in three sessions, which contradicts escalating size. The risk debate therefore kept the Overweight direction but reordered the ladder bottom-heavy, capped total exposure at ~110% of standard weight until the golden cross, and anchored risk at the €236 200-SMA/VWMA confluence with a €234.50 stop, treating size — not a wider stop — as the gap-risk tool. Trader proposal: BUY, entry ~€245, stop €234.50. Final: Overweight."
+  },
+  {
+   "heading": "Limits",
+   "body": "Market-analyst-only configuration (no news, social or fundamentals analysts — fundamentals floor unverifiable in this run), DeepSeek deepseek-chat, one debate round and one risk round. LLM output: verify numbers against primary data before acting. Several Yahoo technical fetches failed in this run (empty Bollinger-band series), so band-width and some volatility claims are only partially verifiable. The scale mapping (Buy/Overweight → Agree, Hold → Partial, Sell/Underweight → Disagree) is ours, not the model's. Research, not investment advice."
+  }
+ ],
+ "sources": []
+}
