@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "id": "playbook-ta-2026-11-30",
- "date": "2026-11-30",
- "title": "Buy list TradingAgents verdicts — 2026-11-30",
- "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Underweight on Rheinmetall (RHM.DE) for 2026-11-30 — a disagreement with the buy list. The Nov 5 gap from 1,003.4 to 841.5 on 1.10M shares (vs a 100–200k norm) stands as a volume-confirmed institutional distribution event, the 200-SMA is falling every session (1,258 → 1,174) with price ~32.6% below it, and the downside path to 693/623 is an ~21% air pocket against ~8% to the 806.97 pivot. The plan is to trim roughly one-third into the 807–820 zone (not at market), hold a core of about one-third original weight, use a close below the 764 10-EMA as the soft reduction trigger ahead of the absolute 725 hard stop, and only treat any long as a ≤0.5x-size trade above 806.97 on >300k volume; the rating re-underwrites upward only on a close above 920 with 990 as confirmation.",
+ "id": "playbook-ta-2026-12-06",
+ "date": "2026-12-06",
+ "title": "Buy list TradingAgents verdicts — 2026-12-06",
+ "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Overweight on Thales (HO.PA) for 2026-12-06 — the first constructive verdict in weeks and agreement with the buy list. The agent reads a regime shift rather than a bounce: HO.PA broke its sequence of lower highs and reclaimed the €236.29 200-SMA on the largest directional up-volume in the sample (569,831 shares on 12-03), with MACD crossing signal, zero and widening (2.84 → 4.60 → 6.06) and a rising VWMA (230.86 → 237.99 across four sessions). The plan does not chase the stretched ~€260 spot (RSI 75.9, above the upper Bollinger band): it buys a reordered value ladder with the largest slug at the €237–240 200-SMA/VWMA confluence, hard stop €234.50 on a daily close below €236, at ~110% of standard single-name weight until the 50/200 golden cross prints.",
  "tags": [
   "tradingagents",
   "buy-list"
@@ -22,21 +22,21 @@
     "rows": [
      [
       "BUY LIST",
-      "RHM.DE",
-      "UNDERWEIGHT",
-      "Disagree",
-      "Trim roughly one-third of the position into the 807–820 zone rather than at market; do not add at current levels. Take the retained core down to about one-third of original weight. Soft reduction trigger: daily close below the 10 EMA at 764; absolute hard stop 725 — but stops are theoretical here given the Nov 5 gap (1,003.4 → 841.5 on 1.10M shares, vs a 100–200k norm), so size for survivability. Any tactical long is capped at 0.5x normal size, requires a confirmed daily close above 806.97 on >300k volume, targets 855–880, and is a trade, not a position. Re-underwrite upward only on a close above 920 (50-SMA/supply wall), with 990 as confirmation. Price target 725, horizon 3–6 months."
+      "HO.PA",
+      "OVERWEIGHT",
+      "Agree",
+      "Overweight but only via a staged value ladder, never near spot: 30% at €248–252 (cap €250), 35% at €243–246 (10 EMA), 35% at €237–240 (200-SMA/VWMA confluence €236.29/€237.99) or on a daily close >€264 with elevated volume. ~110% of standard single-name weight until the 50/200 golden cross prints, then 125%. Hard stop €234.50 on a daily close below €236 — a confluence, not a floor (nearest validated pivot €222.42; €12 intraday moves are routine here). Trim a third on MACD histogram rollover, bearish RSI divergence, close below the 10 EMA on above-average volume, or rejection at €263–264. Partials at €263–264 and €270.71–273.15; horizon 6–18 months."
      ]
     ]
    }
   },
   {
    "heading": "How the agent reasoned",
-   "body": "The bearish case carried the debate on the load-bearing evidence: the Nov 5 distribution gap is the standalone, volume-confirmed event (not the June gap), the falling 200-SMA (~32.6% above price) and ~1,000 unfilled supply cap the reward, and the payoff is asymmetric against holders — roughly +8% to the 806.97 pivot and +16% to the 919.96 50-SMA wall versus a 725 break opening 693 and then the 623 Bollinger lower, a ~21% air pocket in a name with a 4.9% daily ATR. The conservative analyst's strongest point was that a 725 stop is theoretical in a stock that has gapped twice this year, so the neutral analyst's 764-close soft trigger is the operational fix. Both camps also marked this down from Sell: the 10 EMA was reclaimed at 764, 11-27 volume expanded to 347k, ATR contracted from 48 to 39 and RSI recovered off 21.88 — so a naked short into this volatility with a dividend/structural backstop is poor risk-reward. The judge split the difference at roughly one-third core weight, and noted the bull's rearmament floor remains an unverified narrative with no fundamentals report in the market-only configuration — backlog, margin trend and FY guidance must be produced before any upgrade above Hold."
+   "body": "The aggressive analyst won the directional argument and the conservative analyst won the sizing argument, with the neutral analyst holding both to the arithmetic: HO.PA broke its lower-high sequence (€248.21 → €237.36 → €232.78) and reclaimed the 200-SMA on 569,831 shares of directional up-volume (12-03), with a widening MACD (2.84 → 4.60 → 6.06), expanding histogram (+3.58) and VWMA dragged up to €237.99 — a regime-shift profile that a bounce thesis cannot explain. But the trader's top-down 125% overweight put 40% of the position at €248–252, only €8–12 under a €260 spot and €12–15 above the 10 EMA — the largest slug at the least favorable price — while ATR was itself expanding 19% (5.35 → 6.37) in three sessions, which contradicts escalating size. The risk debate therefore kept the Overweight direction but reordered the ladder bottom-heavy, capped total exposure at ~110% of standard weight until the golden cross, and anchored risk at the €236 200-SMA/VWMA confluence with a €234.50 stop, treating size — not a wider stop — as the gap-risk tool. Trader proposal: BUY, entry ~€245, stop €234.50. Final: Overweight."
   },
   {
    "heading": "Limits",
-   "body": "Market-analyst-only configuration (no news, social or fundamentals analysts — the fundamentals floor is unverifiable in this run), DeepSeek deepseek-chat, one debate round and one risk round. Output is LLM-generated: verify every level and figure against live charts before acting. The mapping from TradingAgents ratings to the buy-list agree/partial/disagree scale is ours, not the model's."
+   "body": "Market-analyst-only configuration (no news, social or fundamentals analysts — fundamentals floor unverifiable in this run), DeepSeek deepseek-chat, one debate round and one risk round. LLM output: verify numbers against primary data before acting. Several Yahoo technical fetches failed in this run (empty Bollinger-band series), so band-width and some volatility claims are only partially verifiable. The scale mapping (Buy/Overweight → Agree, Hold → Partial, Sell/Underweight → Disagree) is ours, not the model's. Research, not investment advice."
   }
  ],
  "sources": []
