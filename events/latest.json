@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "id": "events-2026-11-29",
- "date": "2026-11-29",
- "title": "Events alert — 2026-11-29",
- "body": "**Marvell Technology (MRVL) Q3 FY27 — Tue 2026-12-01, results after US close (~16:00 ET / 22:00 Berlin; call ~16:30 ET / 22:30 Berlin).** Consensus: EPS ~$1.10 on revenue ~$3.15B, with the Jan-quarter guide (~$3.74B revenue, FY27 ~$12.06B) the focus — figures per Investing.com/XT previews, not company-verified. Prior quarter beat on EPS/revenue yet the stock fell 11.6%, so guidance matters more than the print. MRVL is the components-layer AI-connectivity bellwether: read-across to CRDO, ALAB, ANET, COHR/LITE and custom-silicon demand vs NVDA/AVGO. A weak AI guide would compound the semis drawdown and argue for holding the cash sleeve; power/utilities (DUK +9.7% 3M, SO +7.7%, Nov 27 close) remain the defensive leg.\n\nContext: no econ prints today or tomorrow. Next gates: November payrolls Fri 2026-12-04 (08:30 ET / 14:30 Berlin), FOMC Dec 8–9, CPI Dec 10.\n\nDerived from research/chain-dossier-2026-10-30.json (MRVL in chain, components layer) and cited earnings-calendar sources. Research material, not investment advice.",
- "generatedAt": "2026-11-29T12:01:28Z"
+ "id": "events-2026-12-07",
+ "date": "2026-12-07",
+ "title": "Market event alert — 2026-12-07",
+ "body": "Two scheduled catalysts dominate the next 48 hours. The FOMC begins its two-day meeting Tuesday, Dec 8 (decision Wed Dec 9, 14:00 ET / 20:00 Berlin), with ~95% odds priced for a 25bp hike to 4.00–4.25%; a hawkish dot plot forces the stress-aware model's rotation toward its 15% cash and ~35% utilities sleeves, while a pause would light the melt-up scenario. Separately, Broadcom (AVGO) reports Wednesday after the close (conf. call 17:00 ET / 23:00 Berlin) — consensus ~$34.8B revenue with AI semis ~$21.7B, the marquee read on semi demand after last week's OpenAI revenue-miss report. AVGO sits ~36% below its June peak, so fiscal-2027 guidance matters more than the print itself. Prudent play: let both clear before adding semis/infrastructure risk; power names are the least exposed to a hot November CPI on Thursday.",
+ "generatedAt": "2026-12-07T07:14:17Z"
 }
