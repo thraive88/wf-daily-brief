@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "playbook-ta-2026-12-07",
+  "date": "2026-12-07",
+  "title": "Buy list TradingAgents verdicts — 2026-12-07",
+  "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Overweight on Leonardo (LDO.MI) for 2026-12-07 — a second consecutive constructive verdict and agreement with the buy list. The agent reads a genuine short/medium-term regime shift: MACD flipped positive on 2026-11-27 with six consecutive histogram expansions to +0.65, the 50-SMA is turning up (49.38 → 49.67), VWMA is rising at 51.60, the upper Bollinger band is expanding (52.61 → 55.13) and price reclaimed the 200-SMA (~52.80) without bearish divergence. The plan refuses to pay the ~€55.64 spot after 12-04 touched 56.45 and closed lower on 45% volume decay (2.37M vs 4.30M shares): it stages in via the 52.70–53.30 confluence (10-EMA 52.69 / 200-SMA 52.80) — ~40% of intended size there, ~35% on a hold/reversal confirmation, ~25% reserved for 49.67 — with a daily-close invalidation at 52.48 (structural failure line 51.90) and stand down rather than average down.",
+  "tags": [
+    "tradingagents",
+    "buy-list"
+  ],
+  "sections": [
+    {
+      "heading": "Verdicts side by side",
+      "table": {
+        "columns": [
+          "Verdict",
+          "Ticker",
+          "TradingAgents",
+          "Agreement",
+          "Key point"
+        ],
+        "rows": [
+          [
+            "BUY LIST",
+            "LDO.MI",
+            "OVERWEIGHT",
+            "Agree",
+            "Overweight but do not pay ~€55.64 spot: 12-04 touched 56.45 and closed lower on 2.37M vs 4.30M shares — a 45% volume decay on the supposed confirmation day. Staged entry: ~40% of intended size at the 52.70–53.30 confluence (10-EMA 52.69 / 200-SMA 52.80), ~35% on a hold/reversal confirmation there, ~25% reserved for a dip toward the 50-SMA at 49.67; cap any momentum tranche (daily close >56.45 on >4.0M shares) at ~25% of intended size. Daily-close invalidation 52.48; structural failure line 51.90 (air gap to the 50-SMA below) — stand down rather than average down. Price target 58.85; horizon 3–6 months."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "How the agent reasoned",
+      "body": "The bull won the thesis but the bear won the trade, and the neutral risk analyst's synthesis was adopted as the tiebreaker. The constructive evidence is real: a MACD flip positive on 2026-11-27 with six consecutive histogram expansions to +0.65 and the MACD line at 1.19, a turning-up 50-SMA (49.38 → 49.67), a rising VWMA at 51.60, upper-Bollinger expansion from 52.61 to 55.13 and a genuine 200-SMA reclaim — no bearish divergence — which ruled out Hold or anything bearish. But the entry is explicitly disfavoured: the agent's strongest cross-examination point was that the 12-04 session touched 56.45 and closed at 55.64 on 2.37M shares versus 4.30M the prior day, volume being used opportunistically to call the same move both decisive and noisy. The report's own BUY was conditional (\"participation, not pursuit\"), so the verdict lands on Overweight with a staged ladder around the 52.70–53.30 confluence, a daily-close stop at 52.48 adjudicated against spot rather than a 53.00 entry (the structurally honest failure line is a close below 51.90, into the air gap toward the 50-SMA at 49.67), and a capped 25% momentum tranche for a >4.0M-volume close above 56.45 — the setup's highest-quality signal. The 59–65 zone was treated as supply, not a checkpoint."
+    },
+    {
+      "heading": "Limits",
+      "body": "Market analyst only (no news, social or fundamentals analyst), DeepSeek deepseek-chat for both quick and deep thinking, one debate round and one risk round — the full pipeline runs four analysts and deeper debates, so single verdicts are noisy; triggers drive entries, not the label. LLM output: technical numbers (EMAs, SMAs, MACD, VWMA, volume) are the agent's own reading of the price data and should be verified against a chart before acting. The mapping of TradingAgents ratings to Agree/Partial/Disagree against the buy list is ours, not the model's."
+    }
+  ],
+  "sources": []
+}
