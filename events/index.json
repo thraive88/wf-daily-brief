@@ -1,7 +1,12 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T07:14:18Z",
+ "updatedAt": "2026-12-08T07:32:18Z",
  "events": [
+  {
+   "date": "2026-12-08",
+   "id": "events-2026-12-08",
+   "title": "Market event alert \u2014 2026-12-08"
+  },
   {
    "date": "2026-12-07",
    "id": "events-2026-12-07",
