@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "playbook-ta-2026-12-23",
+ "date": "2026-12-23",
+ "title": "Buy list TradingAgents verdicts — 2026-12-23",
+ "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Hold on Eaton (ETN) for 2026-12-23 — partial agreement with the buy list, and unchanged from the 2026-11-27 Hold. Price (~$337.04) has reclaimed the 10-EMA ($328.50), Bollinger mid ($330.46) and VWMA ($329.10) on a basis attempt with an RSI divergence and three sessions of expanding MACD histogram, but MACD is still below zero, the 50-SMA ($353.55) and 200-SMA ($390.97) are falling, and the $353–356 zone has rejected three rallies. Hold existing exposure; add only on a volume-confirmed daily close above $353–356 (small first tranche, bulk on a successful retest), treat $301.43 as invalidation — sized for a gap-through fill near $290 — and use $390.97 as the trailing objective once reclaimed.",
+ "tags": [
+  "tradingagents",
+  "buy-list"
+ ],
+ "sections": [
+  {
+   "heading": "Verdicts side by side",
+   "table": {
+    "columns": [
+     "Verdict",
+     "Ticker",
+     "TradingAgents",
+     "Agreement",
+     "Key point"
+    ],
+    "rows": [
+     [
+      "BUY LIST",
+      "ETN",
+      "HOLD",
+      "Partial",
+      "Hold at current size — no add at ~$337.04, no trim or short into the basing pattern. Decision gate $353–356: add only after a volume-confirmed daily close above that zone, small first tranche, bulk on a successful retest. Invalidation $301.43, but size incremental risk for a gap-through fill (e.g. ~$290) given ETN's demonstrated ~7.4% overnight gap and the Nov 4–5 gap from $352.00 to $326.02; keep the first tranche to a ~1% portfolio loss budget on that assumption. Reassess if the falling 50-SMA ($353.55) flattens while price stays below it; use $390.97 as a trailing objective once $353–356 is reclaimed. Price target $390.97; horizon 3–6 months."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "How the agent reasoned",
+   "body": "The debate converged on a genuinely two-sided setup. The bullish evidence is real: an RSI divergence (31.50 at $311.33 on Nov 20 versus 36.39 at $306.34 on Dec 15), three sessions of expanding MACD histogram, reclaims of the 10-EMA ($328.50), Bollinger middle band ($330.46) and VWMA ($329.10), a 28% ATR contraction, and Dec 18 volume of 4.83M shares support a basing attempt. But the case is unconfirmed and low-quality: MACD remains below zero, Dec 21 volume collapsed 58% to 2.02M shares, and the Dec 22 data print is incomplete. The bearish case is stronger at the current price — ETN sits 4.7% below a falling 50-SMA ($353.55) and 13.8% below a falling 200-SMA ($390.97), the $353–356 zone has rejected three rallies (Dec 3's close at $356.01 failed while the 50-SMA was still $379.05), and reward/risk from $337 is roughly 5% up to resistance versus 10%+ down to $301.43, with the Nov 4–5 gap proving the stop is leaky. The research manager rejected both the aggressive add-now case and the conservative push to abandon the setup: Hold, with $353–356 as the gate, $301.43 as invalidation, and $390.97 only as a post-breakout trailing objective."
+  },
+  {
+   "heading": "Limits",
+   "body": "Market-analyst-only configuration (no social, news or fundamentals analyst), DeepSeek deepseek-chat (flash-class) models, one debate round and one risk round — treat this as a structured second opinion, not research-grade diligence. It is an LLM reading a price series; verify every level and number against the tape before acting. The mapping of the agent's Buy/Overweight/Hold/Sell/Underweight rating onto the buy-list agreement column is ours, not the agent's. Dec 22 OHLC data was incomplete in the vendor feed at run time."
+  }
+ ],
+ "sources": []
+}
