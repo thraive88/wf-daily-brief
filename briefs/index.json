@@ -1,7 +1,13 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-08T07:31:52Z",
+ "updatedAt": "2026-12-23T12:19:38Z",
  "briefs": [
+  {
+   "date": "2026-12-23",
+   "id": "brief-2026-12-23",
+   "title": "Daily US Market Brief \u2014 2026-12-23",
+   "snapshotUtc": "2026-12-23 12:12"
+  },
   {
    "date": "2026-12-08",
    "id": "brief-2026-12-08",
