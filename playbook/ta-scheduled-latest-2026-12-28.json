@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "playbook-ta-2026-12-28",
+ "date": "2026-12-28",
+ "title": "Buy list TradingAgents verdicts — 2026-12-28",
+ "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Hold on GE Vernova (GEV) for 2026-12-28 — partial agreement with the buy list, and unchanged from the 2026-11-16 Hold. Price (~$813.74 at the 2026-12-24 close) is bouncing off the December low with a real short-term turn — MACD crossed above signal and zero with an expanding +13.03 histogram, RSI in the mid-50s, 10-EMA rising sharply at $789.08, ATR contracted ~26% to $38.64, and an RSI divergence preceded a 13.8% rally — but the advance to $813–822 came on shrinking volume (819.6k shares on 12-24, 1.58M on 12-23 vs 5–7.6M on prior down days), VWMA ($749.23) still sits below the 20-SMA, the 50-SMA is falling and the 200-SMA ($943.55) is rolling over under a stack of overhead supply at $822.77 / $866 / $900. Hold existing exposure and do not add at $813–822: only a decisive close above $822.77 on ≥3.5M shares with an expanding MACD histogram and RSI >60 opens a small first tranche (25%), with $780 as the tranche stop, $769.94 as the cut-new-tranches line, and a close below $749.23 invalidating the setup and arguing for trimming toward minimum strategic weight.",
+ "tags": [
+  "tradingagents",
+  "buy-list"
+ ],
+ "sections": [
+  {
+   "heading": "Verdicts side by side",
+   "table": {
+    "columns": [
+     "Verdict",
+     "Ticker",
+     "TradingAgents",
+     "Agreement",
+     "Key point"
+    ],
+    "rows": [
+     [
+      "BUY LIST",
+      "GEV",
+      "HOLD",
+      "Partial",
+      "Hold at current weight — do not add at ~$813.74 ($813–822 zone). First small add only on a decisive daily close above $822.77 with ≥3.5M shares (or a two-day average above that), MACD histogram still expanding and RSI >60 — sized at the low end, 25% of intended incremental exposure, with a $780 stop on the new tranche only. Allow two sessions above $822.77 before a possible second tranche; cut any new tranches on a close below $769.94 (20-SMA); trim the core position toward minimum strategic weight on a close below $749.23 (VWMA). Reassess further additions only above $866, with the 200-SMA at $943.55 (rolling over) as the structural repair test. Decision gates $822.77 / $769.94 / $749.23; horizon 3–6 months."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "How the agent reasoned",
+   "body": "The debate resolved into a constructive-but-unconfirmed turn: a Hold rather than an add or a trim. The bullish evidence was judged real — MACD crossed above signal and zero with a widening +13.03 histogram, RSI held the mid-50s, the 10-EMA ($789.08) rose sharply, ATR contracted ~26% from $52.31 to $38.64, a verified RSI divergence preceded a 13.8% rally, and price sits above the 10-EMA and the 20-SMA ($769.94) — so the neutral analyst was right that trimming into an improving short-term tape would be premature. The bear case won on confirmation quality: the push into $813–822 came on shrinking participation (819.6k shares on 12-24, 1.58M on 12-23 versus 5–7.6M on prior down-volume sessions), the VWMA ($749.23) sits below the 20-SMA, the 50-SMA is falling, the 200-SMA ($943.55) is rolling over, and overhead supply is stacked at $822.77, $866, $900 and $943.55. The aggressive analyst was judged too confident pricing the 200-SMA gap as reward (first target $866 is ~6.4% away versus ~4–5% risk to the $780/769.94 area — not compelling asymmetry), and the conservative analyst wrong to treat the whole risk structure as theater: the trader's layered $769.94/$749.23 invalidation is valid for the core, while $780 is better scoped to any newly added tranche (near one ATR, inside the noise floor). Hence: keep GEV exposure, require volume plus price at $822.77 (expanding MACD, RSI >60) to earn incremental capital, scale the initial add at the low end (25%), and require a two-session hold before a second tranche."
+  },
+  {
+   "heading": "Limits",
+   "body": "Market-analyst-only configuration (no social, news or fundamentals analyst), DeepSeek deepseek-chat (flash-class) models, one debate round and one risk round — treat this as a structured second opinion, not research-grade diligence. It is an LLM reading a price series; verify every level and number against the tape before acting. The mapping of the agent's Buy/Overweight/Hold/Sell/Underweight rating onto the buy-list agreement column is ours, not the agent's. Run on 2026-12-28 against the 2026-12-24 close (Dec 25 US holiday and weekend in between). The run needed several checkpoint-resume windows in the sandbox (slow vendor fetches), but the thread is a single continuous analysis."
+  }
+ ],
+ "sources": []
+}
