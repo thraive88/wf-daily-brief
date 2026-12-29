@@ -1,0 +1,1106 @@
+{
+ "schema": 1,
+ "id": "brief-2026-12-29",
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T11:39:08.514158+00:00",
+ "snapshotUtc": "2026-12-29 11:39",
+ "snapshotNote": "pre-market, 06:39 ET · US prices = Dec 28 post-close; crypto live",
+ "regime": {
+  "breadthScore": 46.8,
+  "breadthZone": "Neutral",
+  "equityExposure": "60–75%",
+  "cryptoScore": 22.4,
+  "cryptoZone": "RISK_OFF"
+ },
+ "kpis": [
+  {
+   "label": "S&P 500",
+   "value": "7,418.97",
+   "sub": "-0.2% (prior close)"
+  },
+  {
+   "label": "Nasdaq Comp",
+   "value": "25,090.63",
+   "sub": "-0.4%"
+  },
+  {
+   "label": "Dow",
+   "value": "50,481.92",
+   "sub": "-0.1%"
+  },
+  {
+   "label": "VIX",
+   "value": "16.05",
+   "sub": "+4.0% — normal (16–20) band"
+  },
+  {
+   "label": "US 10Y yield",
+   "value": "5.04%",
+   "sub": "yield level"
+  },
+  {
+   "label": "Market breadth",
+   "value": "46.8 / 100",
+   "sub": "Neutral — equity exposure band 60–75%"
+  },
+  {
+   "label": "Crypto regime",
+   "value": "22.4 / 100",
+   "sub": "RISK_OFF — 5/6 components"
+  },
+  {
+   "label": "BTC",
+   "value": "$48,292",
+   "sub": "+0.0% 24h / +6.6% 7d"
+  }
+ ],
+ "posture": "Breadth reads 46.8/100 — Neutral, equity-exposure band 60–75%: the 8-day breadth MA (0.568) is rising inside a 200-day downtrend, the bearish-signal flag is active but muted (pink zone), and the strongest component is a bullish 60-day S&P-vs-breadth divergence — a base forming, not a confirmed trough. VIX at 16.05 sits in the normal 16–20 band, and the collector's 75-stock universe is split down the middle: 34/75 (45.3%) above their 50-day average and 35/75 (46.7%) above the 200-day, with the Nasdaq Composite below its 200-day (25,091 vs 25,334) and the S&P 500 7,418.97, −5.1% off its Oct 6 high. Crypto regime is RISK_OFF at 22.4/100: BTC is in a bear stack (below its 50- and 200-day averages, 200-day falling), 50.2% below its 1-year high, 0/19 tracked alts above their 200-day, and only 15% of the top-20 positive over 30 days. Today's tape adds two overhangs — the 10-year at 5.04% and a China AI-chip export curb effective Jan 2, with futures soft pre-open — so the posture that fits is selective exposure inside the 60–75% band, not chasing.",
+ "sentiment": "Cautious, holiday-thin risk-off: US strikes on Cuba and a pending China AI-chip export curb (effective Jan 2) soured late-December risk appetite while the 10-year pushed back above 5%. Wednesday's December FOMC minutes are the week's main scheduled catalyst.",
+ "news": [
+  {
+   "text": "Wall Street closed modestly lower Monday: S&P 500 −0.16% to 7,418.97, Nasdaq −0.38% to 25,090.63, Dow −0.11% on light holiday volume; energy was the top sector (+0.5%), communication services the weakest (−1.0%).",
+   "url": "https://mobil.aa.com.tr/en/americas/us-stocks-close-lower-as-tech-shares-slide-geopolitical-tensions-mount/4174101"
+  },
+  {
+   "text": "US airstrikes on Cuba revived geopolitical risk — Havana severed diplomatic ties; cruise and airline stocks fell (Royal Caribbean −2.3%, Norwegian −3%).",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-lower-as-cuba-strikes-revive-geopolitical-concerns/articleshow/137121867.cms"
+  },
+  {
+   "text": "Trump will let Congress's bill restricting advanced AI-chip exports to China become law without his signature (effective Jan 2); Micron fell 1.8% and rare-earth names jumped (USA Rare Earth +13%).",
+   "url": "https://hdfcsky.com/news/nasdaq-falls-0-38percent-as-us-strike-on-cuba-and-chip-export-bill-weigh-on-closing-us-markets-dec-29-2026"
+  },
+  {
+   "text": "Rates back in focus: the 10-year Treasury yield rose above 5% (first since Dec 4) as futures slipped pre-open; investors await Wednesday's Fed December meeting minutes, after two quarter-point hikes in 2026 and signals of more in 2027.",
+   "url": "https://za.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-4645307"
+  },
+  {
+   "text": "Crypto-linked equities fell with bitcoin — Coinbase, Strategy and Robinhood −3.5–3.9% — as BTC trades near $48.3k, −17.6% over 30 days.",
+   "url": "https://www.163.com/dy/article/LFA19ORK05198UNI.html"
+  }
+ ],
+ "tables": [
+  {
+   "id": "stocks",
+   "title": "Top 20 stocks — AI/tech · energy · big tech · value",
+   "note": "Ranked within each sleeve by 0.6×3M + 0.3×1M + 0.1×(distance from 52w high + 50).",
+   "columns": [
+    "#",
+    "Ticker",
+    "Company",
+    "Sleeve",
+    "Price",
+    "1D",
+    "1M",
+    "3M",
+    "1Y",
+    "vs 52wH",
+    "Note"
+   ],
+   "rows": [
+    [
+     "1",
+     "APP",
+     "Applovin Corporation",
+     "AI/tech",
+     "$499.06",
+     "-1.3%",
+     "+31.7%",
+     "+61.9%",
+     "-28.6%",
+     "-28.6%",
+     "3M +61.9%, 28.6% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "2",
+     "ANET",
+     "Arista Networks, Inc.",
+     "AI/tech",
+     "$234.69",
+     "+0.1%",
+     "+43.1%",
+     "+14.5%",
+     "+75.0%",
+     "-0.0%",
+     "3M +14.5%, 0.0% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "3",
+     "PLTR",
+     "Palantir Technologies Inc.",
+     "AI/tech",
+     "$206.82",
+     "-0.6%",
+     "+26.4%",
+     "+10.3%",
+     "+12.3%",
+     "-1.1%",
+     "3M +10.3%, 1.1% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "4",
+     "VST",
+     "Vistra Corp.",
+     "AI/tech",
+     "$147.99",
+     "-0.5%",
+     "+22.0%",
+     "+7.2%",
+     "-8.6%",
+     "-17.9%",
+     "3M +7.2%, 17.9% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "5",
+     "NRG",
+     "NRG Energy, Inc.",
+     "AI/tech",
+     "$107.72",
+     "-1.6%",
+     "+17.2%",
+     "+11.1%",
+     "-33.1%",
+     "-41.5%",
+     "3M +11.1%, 41.5% below 52w high, above 50DMA."
+    ],
+    [
+     "6",
+     "CRWD",
+     "CrowdStrike Holdings, Inc.",
+     "AI/tech",
+     "$259.28",
+     "-0.1%",
+     "+23.9%",
+     "+0.0%",
+     "+117.9%",
+     "-7.0%",
+     "3M +0.0%, 7.0% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "7",
+     "PWR",
+     "Quanta Services, Inc.",
+     "AI/tech",
+     "$669.14",
+     "+0.2%",
+     "+18.3%",
+     "+3.9%",
+     "+55.2%",
+     "-14.8%",
+     "3M +3.9%, 14.8% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "8",
+     "CEG",
+     "Constellation Energy Corporatio",
+     "AI/tech",
+     "$275.06",
+     "-2.0%",
+     "+16.9%",
+     "+5.6%",
+     "-23.2%",
+     "-24.9%",
+     "3M +5.6%, 24.9% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "9",
+     "TRGP",
+     "Targa Resources, Inc.",
+     "Energy",
+     "$315.61",
+     "-0.3%",
+     "+10.5%",
+     "+13.8%",
+     "+71.6%",
+     "-0.3%",
+     "3M +13.8%, 0.3% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "10",
+     "LNG",
+     "Cheniere Energy, Inc.",
+     "Energy",
+     "$314.16",
+     "-0.1%",
+     "+4.0%",
+     "+16.5%",
+     "+63.1%",
+     "-4.9%",
+     "3M +16.5%, 4.9% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "11",
+     "SO",
+     "Southern Company (The)",
+     "Energy",
+     "$94.43",
+     "+0.1%",
+     "-0.6%",
+     "+14.7%",
+     "+7.9%",
+     "-4.7%",
+     "3M +14.7%, 4.7% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "12",
+     "KMI",
+     "Kinder Morgan, Inc.",
+     "Energy",
+     "$33.76",
+     "-0.9%",
+     "+6.5%",
+     "+10.2%",
+     "+23.3%",
+     "-1.9%",
+     "3M +10.2%, 1.9% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "13",
+     "XEL",
+     "Xcel Energy Inc.",
+     "Energy",
+     "$79.64",
+     "+0.0%",
+     "-1.8%",
+     "+14.8%",
+     "+7.5%",
+     "-5.1%",
+     "3M +14.8%, 5.1% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "14",
+     "WMB",
+     "Williams Companies, Inc. (The)",
+     "Energy",
+     "$74.21",
+     "-0.8%",
+     "+11.7%",
+     "+7.6%",
+     "+24.1%",
+     "-6.5%",
+     "3M +7.6%, 6.5% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "15",
+     "CSCO",
+     "Cisco Systems, Inc.",
+     "Big tech",
+     "$132.20",
+     "-0.8%",
+     "+40.3%",
+     "+23.9%",
+     "+69.9%",
+     "-0.8%",
+     "3M +23.9%, 0.8% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "16",
+     "IBM",
+     "International Business Machines",
+     "Big tech",
+     "$281.79",
+     "-1.0%",
+     "+15.7%",
+     "+27.7%",
+     "-7.8%",
+     "-14.4%",
+     "3M +27.7%, 14.4% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "17",
+     "AVGO",
+     "Broadcom Inc.",
+     "Big tech",
+     "$404.12",
+     "+1.4%",
+     "+34.3%",
+     "+15.6%",
+     "+15.7%",
+     "-16.1%",
+     "3M +15.6%, 16.1% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "18",
+     "AMZN",
+     "Amazon.com, Inc.",
+     "Big tech",
+     "$274.04",
+     "-0.1%",
+     "+12.1%",
+     "+11.3%",
+     "+18.1%",
+     "-3.5%",
+     "3M +11.3%, 3.5% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "19",
+     "NCLH",
+     "Norwegian Cruise Line Holdings ",
+     "Value",
+     "$17.90",
+     "-3.0%",
+     "+5.3%",
+     "+25.1%",
+     "-20.1%",
+     "-28.5%",
+     "Fwd P/E 12.6, $8B cap, 3M +25.1%, 28.5% below 52w high, above 50DMA, 200DMA intact."
+    ],
+    [
+     "20",
+     "NU",
+     "Nu Holdings Ltd.",
+     "Value",
+     "$13.23",
+     "-1.3%",
+     "+7.0%",
+     "+8.2%",
+     "-20.6%",
+     "-29.5%",
+     "Fwd P/E 12.6, $64B cap, 3M +8.2%, 29.5% below 52w high, above 50DMA."
+    ]
+   ]
+  },
+  {
+   "id": "etfs",
+   "title": "Top 20 ETFs",
+   "note": "Ranked by 0.6×3M + 0.4×1M across the 57-symbol ETF universe.",
+   "columns": [
+    "#",
+    "Ticker",
+    "Fund",
+    "1M",
+    "3M",
+    "1Y"
+   ],
+   "rows": [
+    [
+     "1",
+     "HACK",
+     "Amplify Cybersecurity ETF",
+     "+27.4%",
+     "+28.4%",
+     "+88.4%"
+    ],
+    [
+     "2",
+     "CIBR",
+     "First Trust NASDAQ Cybersecurit",
+     "+25.5%",
+     "+17.1%",
+     "+64.1%"
+    ],
+    [
+     "3",
+     "XLC",
+     "State Street Communication Serv",
+     "+11.0%",
+     "+5.2%",
+     "-0.8%"
+    ],
+    [
+     "4",
+     "XLRE",
+     "State Street Real Estate Select",
+     "+3.0%",
+     "+9.3%",
+     "+11.2%"
+    ],
+    [
+     "5",
+     "XLU",
+     "State Street Utilities Select S",
+     "+0.1%",
+     "+11.2%",
+     "+1.8%"
+    ],
+    [
+     "6",
+     "XLY",
+     "State Street Consumer Discretio",
+     "+0.9%",
+     "+8.7%",
+     "-1.9%"
+    ],
+    [
+     "7",
+     "SKYY",
+     "First Trust Cloud Computing ETF",
+     "+13.8%",
+     "-0.3%",
+     "+22.9%"
+    ],
+    [
+     "8",
+     "USMV",
+     "iShares MSCI USA Min Vol Factor",
+     "+1.7%",
+     "+5.5%",
+     "+8.6%"
+    ],
+    [
+     "9",
+     "XLP",
+     "State Street Consumer Staples S",
+     "-3.3%",
+     "+8.5%",
+     "+14.1%"
+    ],
+    [
+     "10",
+     "SPLV",
+     "Invesco S&P 500 Low Volatility ",
+     "-2.3%",
+     "+7.3%",
+     "+6.1%"
+    ],
+    [
+     "11",
+     "SCHD",
+     "Schwab US Dividend Equity ETF",
+     "-1.0%",
+     "+5.8%",
+     "+26.5%"
+    ],
+    [
+     "12",
+     "XLV",
+     "State Street Health Care Select",
+     "-1.3%",
+     "+5.9%",
+     "+16.4%"
+    ],
+    [
+     "13",
+     "RSP",
+     "Invesco S&P 500 Equal Weight ET",
+     "+0.9%",
+     "+3.8%",
+     "+12.5%"
+    ],
+    [
+     "14",
+     "VYM",
+     "Vanguard High Dividend Yield ET",
+     "+2.0%",
+     "+3.0%",
+     "+11.6%"
+    ],
+    [
+     "15",
+     "DGRO",
+     "iShares Core Dividend Growth ET",
+     "-0.1%",
+     "+4.4%",
+     "+13.5%"
+    ],
+    [
+     "16",
+     "PAVE",
+     "Global X U.S. Infrastructure De",
+     "+4.2%",
+     "+0.9%",
+     "+9.3%"
+    ],
+    [
+     "17",
+     "MOAT",
+     "VanEck Morningstar Wide Moat ET",
+     "-1.9%",
+     "+4.7%",
+     "+7.5%"
+    ],
+    [
+     "18",
+     "XLI",
+     "State Street Industrial Select ",
+     "+4.1%",
+     "+0.5%",
+     "+8.2%"
+    ],
+    [
+     "19",
+     "VTV",
+     "Vanguard Morningstar Value ETF",
+     "+1.0%",
+     "+2.2%",
+     "+15.9%"
+    ],
+    [
+     "20",
+     "XLF",
+     "State Street Financial Select S",
+     "-0.9%",
+     "+3.3%",
+     "+1.2%"
+    ]
+   ]
+  },
+  {
+   "id": "indexFunds",
+   "title": "Top 20 index funds",
+   "note": "Sorted by 3-month performance, descending.",
+   "columns": [
+    "#",
+    "Ticker",
+    "Fund",
+    "1M",
+    "3M"
+   ],
+   "rows": [
+    [
+     "1",
+     "SCHD",
+     "Schwab US Dividend Equity ETF",
+     "-1.0%",
+     "+5.8%"
+    ],
+    [
+     "2",
+     "VONV",
+     "Vanguard Russell 1000 Value ETF",
+     "+0.6%",
+     "+2.5%"
+    ],
+    [
+     "3",
+     "VTV",
+     "Vanguard Morningstar Value ETF",
+     "+1.0%",
+     "+2.2%"
+    ],
+    [
+     "4",
+     "MDY",
+     "State Street SPDR S&P MIDCAP 40",
+     "+0.5%",
+     "-0.6%"
+    ],
+    [
+     "5",
+     "DIA",
+     "State Street SPDR Dow Jones Ind",
+     "+0.6%",
+     "-1.9%"
+    ],
+    [
+     "6",
+     "VTSAX",
+     "Vanguard Total Stock Market Ind",
+     "+3.0%",
+     "-3.1%"
+    ],
+    [
+     "7",
+     "VTI",
+     "Vanguard Morningstar Total Stoc",
+     "+3.0%",
+     "-3.1%"
+    ],
+    [
+     "8",
+     "SCHX",
+     "Schwab U.S. Large-Cap ETF",
+     "+3.3%",
+     "-3.3%"
+    ],
+    [
+     "9",
+     "VLCAX",
+     "Vanguard Large Cap Index Fund A",
+     "+3.4%",
+     "-3.4%"
+    ],
+    [
+     "10",
+     "ITOT",
+     "iShares Core S&P Total U.S. Sto",
+     "+2.9%",
+     "-3.4%"
+    ],
+    [
+     "11",
+     "VFIAX",
+     "Vanguard 500 Index Fd Admiral S",
+     "+3.1%",
+     "-3.5%"
+    ],
+    [
+     "12",
+     "VOO",
+     "Vanguard S&P 500 ETF",
+     "+3.1%",
+     "-3.5%"
+    ],
+    [
+     "13",
+     "SPY",
+     "State Street SPDR S&P 500 ETF T",
+     "+3.0%",
+     "-3.5%"
+    ],
+    [
+     "14",
+     "IVV",
+     "iShares Core S&P 500 ETF",
+     "+3.0%",
+     "-3.6%"
+    ],
+    [
+     "15",
+     "FXAIX",
+     "Fidelity 500 Index Fund",
+     "+3.1%",
+     "-3.7%"
+    ],
+    [
+     "16",
+     "FSKAX",
+     "Fidelity Total Market Index Fun",
+     "+2.3%",
+     "-4.0%"
+    ],
+    [
+     "17",
+     "IWM",
+     "iShares Russell 2000 Index Fund",
+     "-0.6%",
+     "-4.6%"
+    ],
+    [
+     "18",
+     "ONEQ",
+     "Fidelity Nasdaq Composite Index",
+     "+6.3%",
+     "-6.3%"
+    ],
+    [
+     "19",
+     "VIGAX",
+     "Vanguard Growth Index Fd Admira",
+     "+5.2%",
+     "-7.5%"
+    ],
+    [
+     "20",
+     "VUG",
+     "Vanguard Morningstar Growth ETF",
+     "+5.3%",
+     "-7.5%"
+    ]
+   ]
+  },
+  {
+   "id": "bonds",
+   "title": "Bonds — top 20 by 3-month return",
+   "note": "The 10-year at 5.04% (up 0.16% on the day, +3.9% over the month) keeps duration risk live, and the 1M column shows the damage: every bond in the list is negative, worst in 20+ year Treasuries (TLT −3.1%) and long munis (TFI −2.4%). The 3M numbers cut the other way — MUB +1.4%, TLT +1.3% and IEF +1.3% still lead, while bills and floating-rate sit slightly negative (SGOV −0.3%, BIL −0.3%, FLOT −0.5%) — so duration is an event-driven trade into Wednesday's FOMC minutes rather than a clear 3-month loser.",
+   "columns": [
+    "#",
+    "Ticker",
+    "Fund",
+    "1M",
+    "3M",
+    "1Y"
+   ],
+   "rows": [
+    [
+     "1",
+     "MUB",
+     "iShares National Muni Bond ETF",
+     "-2.1%",
+     "+1.4%",
+     "-4.7%"
+    ],
+    [
+     "2",
+     "TLT",
+     "iShares 20+ Year Treasury Bond ",
+     "-3.1%",
+     "+1.3%",
+     "-9.5%"
+    ],
+    [
+     "3",
+     "IEF",
+     "iShares 7-10 Year Treasury Bond",
+     "-1.5%",
+     "+1.3%",
+     "-6.1%"
+    ],
+    [
+     "4",
+     "TFI",
+     "State Street SPDR Nuveen ICE Mu",
+     "-2.4%",
+     "+1.2%",
+     "-5.7%"
+    ],
+    [
+     "5",
+     "AGG",
+     "iShares Core U.S. Aggregate Bon",
+     "-1.2%",
+     "+0.7%",
+     "-4.8%"
+    ],
+    [
+     "6",
+     "GOVT",
+     "iShares U.S. Treasury Bond ETF",
+     "-1.3%",
+     "+0.6%",
+     "-4.5%"
+    ],
+    [
+     "7",
+     "BND",
+     "Vanguard Total Bond Market ETF",
+     "-1.2%",
+     "+0.6%",
+     "-4.8%"
+    ],
+    [
+     "8",
+     "LQD",
+     "iShares iBoxx $ Investment Grad",
+     "-1.3%",
+     "+0.4%",
+     "-7.1%"
+    ],
+    [
+     "9",
+     "VCIT",
+     "Vanguard Intermediate-Term Corp",
+     "-1.2%",
+     "+0.4%",
+     "-6.4%"
+    ],
+    [
+     "10",
+     "BNDX",
+     "Vanguard Total International Bo",
+     "-1.3%",
+     "+0.3%",
+     "-2.9%"
+    ],
+    [
+     "11",
+     "TIP",
+     "iShares TIPS Bond ETF",
+     "-1.6%",
+     "+0.1%",
+     "-5.4%"
+    ],
+    [
+     "12",
+     "SHY",
+     "iShares 1-3 Year Treasury Bond ",
+     "-0.6%",
+     "+0.0%",
+     "-2.1%"
+    ],
+    [
+     "13",
+     "VCSH",
+     "Vanguard Short-Term Corporate B",
+     "-0.8%",
+     "-0.1%",
+     "-3.4%"
+    ],
+    [
+     "14",
+     "IAGG",
+     "iShares International Aggregate",
+     "-1.6%",
+     "-0.2%",
+     "-2.0%"
+    ],
+    [
+     "15",
+     "SGOV",
+     "iShares 0-3 Month Treasury Bond",
+     "-0.3%",
+     "-0.3%",
+     "+0.0%"
+    ],
+    [
+     "16",
+     "BIL",
+     "State Street SPDR Bloomberg 1-3",
+     "-0.3%",
+     "-0.3%",
+     "-0.0%"
+    ],
+    [
+     "17",
+     "FLOT",
+     "iShares Floating Rate Bond ETF",
+     "-0.4%",
+     "-0.5%",
+     "-0.1%"
+    ],
+    [
+     "18",
+     "PCY",
+     "Invesco Emerging Markets Sovere",
+     "-1.1%",
+     "-1.5%",
+     "-9.2%"
+    ],
+    [
+     "19",
+     "EMB",
+     "iShares J.P. Morgan USD Emergin",
+     "-0.9%",
+     "-1.6%",
+     "-6.9%"
+    ],
+    [
+     "20",
+     "HYG",
+     "iShares iBoxx $ High Yield Corp",
+     "-0.3%",
+     "-1.6%",
+     "-5.4%"
+    ]
+   ]
+  },
+  {
+   "id": "crypto",
+   "title": "Crypto — top 20 by market cap",
+   "note": "BTC $48,292 (7d +6.6%, 30d −17.6%) sits in a bear stack below its 50- and 200-day averages, 50.2% below its 1-year high; regime 22.4/100 RISK_OFF — 0/19 tracked alts above their 200-day, only 15% of the top-20 positive over 30d, funding near baseline (0.0074%/8h). Values marked ≈ use CoinGecko's 200-day change; 1Y is CoinGecko native.",
+   "columns": [
+    "Symbol",
+    "Name",
+    "Price",
+    "24h",
+    "7d",
+    "30d",
+    "6M",
+    "1Y",
+    "Mkt cap"
+   ],
+   "rows": [
+    [
+     "BTC",
+     "Bitcoin",
+     "$48,292.00",
+     "+0.0%",
+     "+6.6%",
+     "-17.6%",
+     "-21.5%",
+     "-45.1%",
+     "$971.8B"
+    ],
+    [
+     "ETH",
+     "Ethereum",
+     "$1,548.63",
+     "+0.8%",
+     "+5.7%",
+     "-4.4%",
+     "-8.8%",
+     "-47.9%",
+     "$189.5B"
+    ],
+    [
+     "BNB",
+     "BNB",
+     "$459.62",
+     "+0.8%",
+     "+3.8%",
+     "-15.4%",
+     "-17.6%",
+     "-46.0%",
+     "$60.4B"
+    ],
+    [
+     "XRP",
+     "XRP",
+     "$0.755415",
+     "-1.6%",
+     "+0.9%",
+     "-18.0%",
+     "-30.4%",
+     "-59.7%",
+     "$48.2B"
+    ],
+    [
+     "SOL",
+     "Solana",
+     "$59.50",
+     "+1.4%",
+     "+3.8%",
+     "-14.6%",
+     "-26.2%",
+     "-52.7%",
+     "$35.5B"
+    ],
+    [
+     "FIGR_HELOC",
+     "Figure Heloc",
+     "$1.01",
+     "–",
+     "+1.0%",
+     "-4.8%",
+     "≈-2.0%",
+     "-0.9%",
+     "$29.2B"
+    ],
+    [
+     "TRX",
+     "TRON",
+     "$0.285973",
+     "+0.6%",
+     "+2.8%",
+     "-4.3%",
+     "-9.9%",
+     "+1.3%",
+     "$27.2B"
+    ],
+    [
+     "HYPE",
+     "Hyperliquid",
+     "$67.65",
+     "-0.6%",
+     "+3.7%",
+     "+10.2%",
+     "≈+14.9%",
+     "+164.9%",
+     "$15.9B"
+    ],
+    [
+     "ZEC",
+     "Zcash",
+     "$813.71",
+     "+4.6%",
+     "+32.7%",
+     "+16.5%",
+     "+87.4%",
+     "+56.8%",
+     "$13.9B"
+    ],
+    [
+     "LEO",
+     "LEO Token",
+     "$8.99",
+     "+0.2%",
+     "-2.4%",
+     "-1.8%",
+     "-1.5%",
+     "+4.1%",
+     "$8.3B"
+    ],
+    [
+     "XMR",
+     "Monero",
+     "$391.68",
+     "+3.0%",
+     "+7.4%",
+     "-5.8%",
+     "+23.5%",
+     "-11.7%",
+     "$7.4B"
+    ],
+    [
+     "DOGE",
+     "Dogecoin",
+     "$0.046311",
+     "-1.8%",
+     "-2.5%",
+     "-16.9%",
+     "-37.5%",
+     "-62.9%",
+     "$7.3B"
+    ],
+    [
+     "LINK",
+     "Chainlink",
+     "$7.54",
+     "+0.9%",
+     "-0.9%",
+     "-17.5%",
+     "-2.6%",
+     "-39.8%",
+     "$5.9B"
+    ],
+    [
+     "WBT",
+     "WhiteBIT Coin",
+     "$49.34",
+     "+0.3%",
+     "+5.0%",
+     "-16.3%",
+     "-11.3%",
+     "-12.0%",
+     "$5.8B"
+    ],
+    [
+     "ADA",
+     "Cardano",
+     "$0.123266",
+     "-0.1%",
+     "-1.6%",
+     "-13.1%",
+     "-23.6%",
+     "-66.7%",
+     "$4.6B"
+    ],
+    [
+     "XLM",
+     "Stellar",
+     "$0.109459",
+     "-0.7%",
+     "-1.6%",
+     "-9.5%",
+     "-45.0%",
+     "-50.4%",
+     "$3.9B"
+    ],
+    [
+     "CC",
+     "Canton",
+     "$0.094965",
+     "+10.0%",
+     "+11.3%",
+     "+32.5%",
+     "≈-41.6%",
+     "-23.6%",
+     "$3.8B"
+    ],
+    [
+     "BCH",
+     "Bitcoin Cash",
+     "$181.73",
+     "+0.2%",
+     "+2.2%",
+     "-11.5%",
+     "-17.5%",
+     "-70.1%",
+     "$3.7B"
+    ],
+    [
+     "RLUSD",
+     "Ripple USD",
+     "$0.999809",
+     "-0.0%",
+     "-0.0%",
+     "-0.0%",
+     "-0.0%",
+     "-0.0%",
+     "$3.1B"
+    ],
+    [
+     "LTC",
+     "Litecoin",
+     "$39.71",
+     "-2.2%",
+     "-4.7%",
+     "-8.0%",
+     "-8.8%",
+     "-49.1%",
+     "$3.1B"
+    ]
+   ]
+  }
+ ],
+ "disclaimer": "Research material for your own review — not personalized investment advice. No trades were placed."
+}
