@@ -866,7 +866,7 @@
   {
    "id": "crypto",
    "title": "Crypto — top 20 by market cap",
-   "note": "BTC $48,292 (7d +6.6%, 30d −17.6%) sits in a bear stack below its 50- and 200-day averages, 50.2% below its 1-year high; regime 22.4/100 RISK_OFF — 0/19 tracked alts above their 200-day, only 15% of the top-20 positive over 30d, funding near baseline (0.0074%/8h). Values marked ≈ use CoinGecko's 200-day change; 1Y is CoinGecko native.",
+   "note": "BTC $48,292 (7d +6.6%, 30d −17.6%) sits in a bear stack below its 50- and 200-day averages, 50.2% below its 1-year high; regime 22.4/100 RISK_OFF — 0/19 tracked alts above their 200-day, only 15% of the top-20 positive over 30d, funding near baseline (0.0074%/8h).",
    "columns": [
     "Symbol",
     "Name",
