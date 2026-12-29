@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "playbook-ta-2026-12-29",
+ "date": "2026-12-29",
+ "title": "Buy list TradingAgents verdicts — 2026-12-29",
+ "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Hold on ASML for 2026-12-29 — partial agreement with the buy list, and unchanged from the 2026-11-17 Hold. At ~1,402 price sits below a fast-falling 50-SMA (1,433.25) and the 200-SMA (1,588.57) with a live death-cross setup, and the 1,431–1,434 confluence (50-SMA plus upper Bollinger ~1,431.38) already rejected price on 12/18 at 1,434.43, while the bounce has run on 1.5–1.9M-share sessions against 4.01M/3.29M capitulation prints — seller exhaustion rather than demonstrated demand — and reward/risk to the 200-day against the 1,247.01 low is only ~1.2:1. But the short-term turn is real: price above a rising 10-EMA (~1,363) and VWMA (1,309.60→1,340.20), MACD above signal with an expanding +15.87 histogram off a −81.36 trough, RSI back at 52.74, ATR compressed ~25% (76.11→57.20), and the 1,271.57/1,271.99 lows above the 12/10 low. Hold existing exposure at the lower end of the band with no new money into 1,431–1,434 and no short: the binary trigger is a daily close above ~1,434 followed by a retest holding ~1,434 on volume above ~1.57M shares, only then adding ~⅓ of intended full size (second tranche on a subsequent close above the prior swing high); trim the first tranche on a daily close below the 10-EMA (~1,363) and the remainder below the mid-band (~1,338); any close below 1,247.01 is conclusive invalidation — cut to minimal/zero; risk-budget the structure to ~0.5–0.75% of portfolio with 1,247 as the invalidation level.",
+ "tags": [
+  "tradingagents",
+  "buy-list"
+ ],
+ "sections": [
+  {
+   "heading": "Verdicts side by side",
+   "table": {
+    "columns": [
+     "Verdict",
+     "Ticker",
+     "TradingAgents",
+     "Agreement",
+     "Key point"
+    ],
+    "rows": [
+     [
+      "BUY LIST",
+      "ASML",
+      "HOLD",
+      "Partial",
+      "Hold existing exposure at the lower end of the exposure band (~1,402) — no new money into the 1,431–1,434 confluence (50-SMA 1,433.25 / upper Bollinger ~1,431.38), no short. Binary trigger: daily close above ~1,434 followed by a retest that holds ~1,434 on volume above ~1.57M shares (the 12/28 print) → add ~⅓ of intended full size, second tranche on a subsequent close above the prior swing high. Trim first tranche on daily close below the 10-EMA (~1,363), remainder below the mid-band (~1,338); daily close below 1,247.01 (12/10 low) is conclusive invalidation — cut to minimal/zero. Size the whole structure to ~0.5–0.75% of portfolio risk using 1,247 as the invalidation level (ATR ~57, ~4% of price); reassess weekly; 200-SMA 1,588.57 is the medium-term repair test."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "How the agent reasoned",
+   "body": "The debate resolved to a standoff: a constructive short-term bounce inside an unconfirmed medium-term downtrend. The bear won the factual exchange — the bull's higher-low sequence does not survive scrutiny (the cited closes run 1,266.22 → 1,303.08 → 1,247.01, a lower low, not a base), the 50-SMA is falling fast (1,702.63 on 10/30 → 1,587.76 on 12/01 → 1,433.25 on 12/28) with a death-cross setup live above a 200-SMA at 1,588.57, the 1,431–1,434 zone already rejected price once, the bounce came on less than half the capitulation volume, and reward/risk from ~1,402 to the 200-day against the 1,247 low is only ~1.2:1 — so the aggressive analyst's 4:1 payoff case was judged overstated because it measures from a baseline the book does not own (~11% away to the 1,247 invalidation). The bull's counter is real, though: above a rising 10-EMA and VWMA, MACD crossed above signal with an expanding histogram, RSI reclaimed 50, ATR contracted ~25%, the 12/10 low is intact, and the EUV monopoly plus installed-base/service economics remain an intact structural backstop. The risk team sided with the neutral analyst's sizing correction — keep the Hold at the lower end of the band and defer the decision to one clean trigger — rather than the conservative analyst's 1,434-rejection trim trigger, which would whipsaw out of a normal retest. No averaging up into resistance and no short into an improving tape: Hold."
+  },
+  {
+   "heading": "Limits",
+   "body": "Market-analyst-only configuration (no social, news or fundamentals analyst), DeepSeek deepseek-chat (flash-class) models, one debate round and one risk round — treat this as a structured second opinion, not research-grade diligence. It is an LLM reading a price series; verify every level and number against the tape before acting. The mapping of the agent's Buy/Overweight/Hold/Sell/Underweight rating onto the buy-list agreement column is ours, not the agent's. Run on 2026-12-29 against the 2026-12-28 close (~1,402; 12-28 was the last full session). The run completed end-to-end in a single bridge call."
+  }
+ ],
+ "sources": []
+}
