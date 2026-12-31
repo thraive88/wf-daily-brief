@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "playbook-ta-2026-12-31",
+  "date": "2026-12-31",
+  "title": "Buy list TradingAgents verdicts — 2026-12-31",
+  "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Hold on FTNT for 2026-12-31 — partial agreement with the buy list, and unchanged in rating from the 2026-11-20 Hold, though price has since run from ~$131 to ~$214.82. The trend is fully intact — perfect rising MA stack (10 EMA 197.49 > 50 SMA 158.03 > 200 SMA 143.66), freshly positive MACD with expanding +2.88 histogram, no RSI divergence, no close below the 20-SMA (183.32) — but the entry is stretched: ~36% above the 50-SMA and ~50% above the 200-SMA after a 72% six-week move, fading volume on new highs (5.42M → 4.32M → 2.74M), and a demonstrated base rate of 18% earnings-driven gap-downs (Aug 2025, Oct 2026). Hold full existing exposure: tighten trailing stops to 197–198, hard exit on a daily close below 183.32, and suspend — not cancel — staged adds through the next earnings/guidance release; re-underwrite the technical entry afterward.",
+  "tags": [
+    "tradingagents",
+    "buy-list"
+  ],
+  "sections": [
+    {
+      "heading": "Verdicts side by side",
+      "table": {
+        "columns": [
+          "Verdict",
+          "Ticker",
+          "TradingAgents",
+          "Agreement",
+          "Key point"
+        ],
+        "rows": [
+          [
+            "BUY LIST",
+            "FTNT",
+            "HOLD",
+            "Partial",
+            "Maintain full existing exposure at ~$214.82 — no add at these levels, no exit. Rising MA stack (10 EMA 197.49 > 50 SMA 158.03 > 200 SMA 143.66), expanding MACD histogram +2.88, no RSI divergence, no close below the 20-SMA (183.32); but price sits ~36% above the 50-SMA / ~50% above the 200-SMA after a 72% six-week move, rally volume fades (5.42M → 4.32M → 2.74M), and 7.7% to the first defense line vs 14.7% to hard invalidation is poor asymmetry in an 8.58-ATR (~4%) name. Tighten trailing stops to 197–198; hard invalidation daily close <183.32. Suspend staged buys through the next earnings/guidance release (18% single-day guidance gaps in Aug 2025 and Oct 2026 show stops can be bypassed); after re-underwriting, staged entries only at 197–198 (10 EMA / 2-ATR confluence, 20-SMA holding) or 183–187 (Bollinger mid / VWMA 187.50 confluence). Escalate to Overweight on constructive consolidation closing the gap to the 10 EMA, or defense-and-reclaim of 183–187 on above-average volume. Time horizon: through the next earnings release, then reassess over 2–3 months."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "How the agent reasoned",
+      "body": "The debate framed a clean clash between a confirmed uptrend and a stretched entry, and the research manager decided neither side earned a directional rating. The bull's tape is real: a perfect rising moving-average stack (10 EMA 197.49 > 50 SMA 158.03 > 200 SMA 143.66), MACD decisively positive with an expanding +2.88 histogram, price back above the entire October pre-shock level, and 10.6M / 19.1M volume legs suggesting institutional accumulation; the bear overreached calling a top while there is still no RSI divergence, no histogram contraction and no close below the 20-SMA. But the bear landed the sharper blows for fresh money at $214.82: ~36% above the 50-SMA and ~50% above the 200-SMA after a 72% six-week run, fading volume on new highs (5.42M → 4.32M → 2.74M), a 7.7% gap to the first defense line and 14.7% to hard invalidation (183.32) in an 8.58-ATR name, no fundamental or valuation leg in the record, and the demonstrated 18% guidance-driven gap-downs (August 2025, October 2026) that no stop can protect against — so pre-committing buys into the coming guidance release is unwise. The risk team largely ratified this: exiting or shorting an intact trend would fight the tape, but the 230–250 continuation target lacks measured-move or valuation support and the original 183–187 second tranche sits only 2–4% above the hard stop — an internally inconsistent ladder. The resolution: Hold full existing exposure, trail stops at 197–198, keep 183.32 as the structural exit, suspend staged adds until after earnings/guidance, and re-underwrite the entry then; upgrade only on a controlled consolidation that lets the 10 EMA converge toward price, or on defense and reclaim of the 183–187 confluence on above-average volume, and downgrade to Underweight if the MACD histogram prints its first contraction with a close below the 20-SMA on above-average volume."
+    },
+    {
+      "heading": "Limits",
+      "body": "Market-analyst-only configuration (no social, news or fundamentals analyst — the debate itself notes the record carries no fundamental or valuation leg), DeepSeek deepseek-chat models, one debate round and one risk round — treat this as a structured second opinion, not research-grade diligence. It is an LLM reading a price series; verify every level and number against the tape before acting. The mapping of the agent's Buy/Overweight/Hold/Sell/Underweight rating onto the buy-list agreement column is ours, not the agent's. Run on 2026-12-31 against the latest close (~$214.82)."
+    }
+  ],
+  "sources": []
+}
