@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "playbook-ta-2027-01-01",
+  "date": "2027-01-01",
+  "title": "Buy list TradingAgents verdicts — 2027-01-01",
+  "summary": "TradingAgents (market analyst only, DeepSeek deepseek-chat, one debate and one risk round) returned Hold on HO.PA for 2027-01-01 — partial agreement with the buy list, and a step down from the 2026-12-06 Overweight call after the stock ran from ~€260 to ~€288.70. The primary uptrend is intact — a fully ordered, rising MA stack (10 EMA 281.53 > 20 SMA 273.38 > 50 SMA 247.36 > 200 SMA 238.96) with the 200-SMA inflected upward and VWMA 273.48 confirming the December rally was broadly distributed — but the entry is stretched: ~16.7% above the 50-SMA, RSI 79.08 with bearish divergence, MACD histogram compressed ~83% to 0.64, and thinning volume into the 288.70 high (569,831 shares on Dec 3 → 99,193 on Dec 31). Hold the core, trail the protective stop at 278, treat a rising-volume decisive close below 273.38 as structural invalidation, and defer all adds until a volume-confirmed stabilization in 273–281.53 or a breakout above 293.24 on >~300k shares — capped at one-third of the current position in two tranches.",
+  "tags": [
+    "tradingagents",
+    "buy-list"
+  ],
+  "sections": [
+    {
+      "heading": "Verdicts side by side",
+      "table": {
+        "columns": [
+          "Verdict",
+          "Ticker",
+          "TradingAgents",
+          "Agreement",
+          "Key point"
+        ],
+        "rows": [
+          [
+            "BUY LIST",
+            "HO.PA",
+            "HOLD",
+            "Partial",
+            "Maintain the existing core at ~€288.70 — no add, no trim. Rising MA stack (10 EMA 281.53 > 20 SMA 273.38 > 50 SMA 247.36 > 200 SMA 238.96), 200-SMA inflected upward, VWMA 273.48 ≈ 20-SMA; but stretched ~16.7% above the 50-SMA, RSI 79.08 with bearish divergence vs the Dec 11 peak 81.72, MACD histogram compressed ~83% to 0.64, and fading volume into the high (569,831 shares Dec 3 → 99,193 Dec 31). Trail protective stop 278; structural invalidation 273.38 — a decisive close below on rising volume → small core or flat. Upper Bollinger ~293.24 only ~1.9% away vs ~5.3% down to the 273.38 convergence, with an air pocket toward the 258.70 gap top if it fails. Adds deferred and capped at one-third of the current position in two tranches: volume-confirmed stabilization 273–281.53 or breakout >293.24 on >~300k shares; trim opportunistically into 293.24 if strength lacks volume expansion. Time horizon 3–6 months."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "How the agent reasoned",
+      "body": "The debate split cleanly between a durable uptrend and a stretched entry, and the research manager chose to stay exposed without increasing exposure. The bull's regime case holds: the moving-average stack is fully ordered and rising (10 EMA 281.53 > 20 SMA 273.38 > 50 SMA 247.36 > 200 SMA 238.96), the 200-SMA has inflected upward after its downtrend, ATR contracted during the advance, and VWMA 273.48 matching the 20-SMA says the December rally was broadly distributed rather than spike-driven — a coiled-spring setup awaiting January liquidity. The conservative analyst landed the sharper warns for new money: price sits ~16.7% above the 50-SMA and ~20.8% above the 200-SMA, RSI 79.08 shows bearish divergence against the December 11 peak of 81.72 despite a higher Dec 31 price, the MACD histogram has compressed about 83% to 0.64 and could cross on modest selling, and the leg from 258.70 to 288.70 came on steadily thinning volume (569,831 shares Dec 3 → 99,193 Dec 31), leaving the high's conviction unverified until liquidity returns. The asymmetry is poor — roughly 1.9% to the upper band near 293.24 versus ~5.3% to the 273.38 triple-anchor (20-SMA / VWMA / structural shelf) and an air pocket toward the 258.70 gap top below that — but nothing is broken: MACD remains above signal, no confirmed reversal, so de-risking the core on warnings alone is unwarranted. The risk team ratified the neutral synthesis: hold the core, tighten the stop to 278, require actual volume confirmation for any add-on even on a pullback, cap adds at one-third of the position in two tranches, and reduce to a small core or flat only on a rising-volume decisive close below 273.38."
+    },
+    {
+      "heading": "Limits",
+      "body": "Market-analyst-only configuration (no social, news or fundamentals analyst), DeepSeek deepseek-chat models, one debate round and one risk round — treat this as a structured second opinion, not research-grade diligence. It is an LLM reading a price series; verify every level and number against the tape before acting. The mapping of the agent's Buy/Overweight/Hold/Sell/Underweight rating onto the buy-list agreement column is ours, not the agent's. Run on 2027-01-01 — a market holiday (New Year's Day), so the analysis is against the 2026-12-31 close (~€288.70) and the 99,193-share year-end session; low holiday liquidity is itself one of the caveats the agent flagged."
+    }
+  ],
+  "sources": []
+}
