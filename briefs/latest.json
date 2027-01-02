@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "id": "brief-2027-01-01",
- "date": "2027-01-01",
- "generatedAt": "2027-01-01T13:37:03.136915+00:00",
- "snapshotUtc": "2027-01-01 13:37",
- "snapshotNote": "pre-market, 08:37 ET · US prices = Dec 31 post-close; crypto live",
+ "id": "brief-2027-01-02",
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T19:51:07.610252+00:00",
+ "snapshotUtc": "2027-01-02 19:51",
+ "snapshotNote": "weekend snapshot, 14:51 ET · US prices = Dec 31 post-close (Jan 1 holiday); crypto live",
  "regime": {
   "breadthScore": 46.0,
   "breadthZone": "Neutral",
-  "equityExposure": "60–75%",
-  "cryptoScore": 25.0,
+  "equityExposure": "60-75%",
+  "cryptoScore": 21.2,
   "cryptoZone": "RISK_OFF"
  },
  "kpis": [
@@ -41,41 +41,41 @@
   {
    "label": "Market breadth",
    "value": "46.0 / 100",
-   "sub": "Neutral — equity exposure band 60–75%"
+   "sub": "Neutral — equity exposure band 60-75%"
   },
   {
    "label": "Crypto regime",
-   "value": "25.0 / 100",
+   "value": "21.2 / 100",
    "sub": "RISK_OFF — 5/6 components"
   },
   {
    "label": "BTC",
-   "value": "$49,511",
-   "sub": "-2.7% 24h / -2.0% 7d"
+   "value": "$47,101",
+   "sub": "-4.0% 24h / -4.0% 7d"
   }
  ],
- "posture": "Breadth reads 46/100, Neutral, with the model's equity-exposure band at 60–75%: the 8-day breadth MA (0.562) is rising inside a 200-day downtrend, a muted bearish signal is still active, and the 24th-percentile reading sits alongside a constructive divergence (S&P −6.6% over 60 days vs breadth 8MA +0.084) that hints at bottom formation. VIX at 17.69 is mid-range in the normal 16–20 band, but the tape is defensive: the S&P 500 fell a fourth straight session to close 2026 at 7,265.61 (still +6.1% on the year, ~7.5% below the October record) as hawkish Fed minutes, a 5.20% 10-year and a ~6% oil spike hit all 11 sectors. In the collector's 75-stock universe, 28 names are above their 50-day average and 32 above their 200-day — selective, not broken. Crypto is the weak leg: 25/100 RISK_OFF with BTC below both its 50- and 200-day averages.",
- "sentiment": "Cautious, risk-off: hawkish FOMC minutes (hike to 4.00–4.25%, more expected in 2027), a 5.20% 10-year and an oil spike drove a fourth straight losing session — 439 decliners vs 58 advancers, all 11 sectors lower. Crypto sentiment is at extreme fear (Fear & Greed ~18) with BTC below $50k.",
+ "posture": "The breadth model reads Neutral (46/100, exposure guidance 60-75%) but the internals are stressed: TraderMonty's bearish signal is active (pink zone), the breadth index sits in the 24th historical percentile, and none of the 75 AI/energy/big-tech names in our universe trades above its 50- or 200-day average. The one constructive note is a bullish S&P-vs-breadth divergence with the 8MA rising off an 81-day-old peak - early bottom formation, not yet a turn. VIX at 17.7 sits in the normal 16-20 band and understates the tape: four straight down sessions into year-end, a 5.20% 10-year yield, a Fed priced ~85% for another hike at the Jan 26-27 meeting, and Brent at $90 on renewed US strikes on Iran. Keep new entries small and selective and wait for a follow-through day before raising equity exposure.",
+ "sentiment": "Defensive and risk-off: equities closed 2026 on a four-day losing streak, crypto is selling off on geopolitical headlines (BTC under $47k), and the Iran-driven oil spike plus a hawkish Fed leave little appetite for risk into Monday's open.",
  "news": [
   {
-   "text": "Year-end close: S&P 500 −0.90% to 7,265.61 on Dec 31, a fourth straight loss; 2026 still ends +6.1% (weakest year since 2022), ~7.5% below the Oct 6 record. Breadth was brutal — 58 advancers vs 439 decliners, all 11 sectors lower; Nvidia −1.3% on the day (−28% in 2026).",
-   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+   "text": "Wall Street was closed Friday for New Year's Day; Thursday's final 2026 session fell for a fourth consecutive day - S&P 500 -0.90% to 7,265.61 (+6.14% in 2026), Nasdaq -0.96% to 24,493.17.",
+   "url": "https://www.moneyworks4me.com/company/news/index/id/855184"
   },
   {
-   "text": "Hawkish Fed minutes: the Dec 8–9 meeting's minutes showed almost all participants see further 2027 hikes after the unanimous 25bp move to 4.00–4.25%; the 10-year jumped ~12–14bp to 5.20% on Dec 31 (highest year-end close since 1999).",
-   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/federal-reserves-december-meeting-minutes-show-strong-lean-more-rate-hikes-heightened-inflation"
+   "text": "Fed: December minutes showed a unanimous 25bp hike to 4.00-4.25% with broad support for more tightening; futures price ~85% odds of another hike at the Jan 26-27 meeting, and the 10-year yield sits near 5.2%.",
+   "url": "https://www.fool.com/investing/2026/12/30/buckle-up-heres-how-many-fed-rate-hikes-fomc-investors-polymarket-forecast-in-2027/"
   },
   {
-   "text": "Geopolitics: oil surged on a NYT report that President Trump is weighing renewed strikes on Iran — Brent +~6% to ~$89–90, WTI +5.7% to $80.73 — adding an inflation impulse on top of the hawkish Fed.",
-   "url": "https://www.swissinfo.ch/eng/oil-surge-dents-stocks-and-bonds-into-year-end%3a-markets-wrap/92616744"
+   "text": "Oil jumped ~7% (Brent $90.33, WTI $80.87) on reports of renewed U.S. strikes on Iran, confirmed by the White House on Jan 1 - a fresh inflation and risk-off shock into the new year.",
+   "url": "https://www.163.com/dy/article/LFHT8HVL05198NMR.html"
   },
   {
-   "text": "Copper shock: a 15% US tariff on refined copper imports took effect Jan 1 (rising to 30% in 2028); COMEX copper +~9% and copper miners ripped (Freeport +11.6%, Southern Copper +7.3%) as the one green pocket in the tape.",
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+   "text": "Bitcoin fell below $47,000 on Jan 2 (-4.5% in 24h) as the Iran strikes hit risk appetite; ~$458M of crypto longs were liquidated, capping a year in which BTC fell ~44% and spot BTC ETFs saw ~$7.3B of net outflows.",
+   "url": "https://www.outlookmoney.com/invest/bitcoin-falls-below-47000-as-cryptocurrency-starts-2027-on-a-weak-note"
   },
   {
-   "text": "Crypto: BTC sits near $49.1k on New Year's Day after a −43% 2026 — its first back-to-back losing years — ~62% below the ~$126k all-time high; Fear & Greed ~18 (extreme fear), spot bitcoin ETFs logged a record ~$7.4B 2026 net outflow, and quantum-resistance proposals dominate the narrative ahead of Coinbase's Jan 19 upgrade.",
-   "url": "https://www.mitrade.com/en/articulo/news/live-news/article-8-2343018-20270101"
+   "text": "Semis enter 2027 at compressed valuations (Nasdaq-100 forward P/E ~16.9x vs 19.7x five-year average; NVDA ~10x forward) with chips expected to drive roughly half of S&P 500 EPS growth in 2027 - TSMC's Jan 14 report is the first major test.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/semis-drive-50-earnings-growth-062651648.html"
   }
  ],
  "tables": [
@@ -691,7 +691,7 @@
   {
    "id": "bonds",
    "title": "Bonds — top 20 by 3-month return",
-   "note": "The 10-year closed 2026 at 5.20% — the highest year-end since 1999 — after jumping ~12bp on Dec 31 on hawkish Fed minutes, an oil spike and the new copper tariff, keeping duration-repricing risk live into 2027. Over the trailing 3 months duration has trod water rather than broken — TLT +0.1% and IEF +0.4% vs ~0% for cash-like BIL/SGOV, munis lead (MUB +0.8%) — while the damage sits in credit (HYG −1.7%, EMB −1.8%), so the exposure at risk is fresh money at 5.2% and widening spreads, not realized 3-month duration losses.",
+   "note": "With the 10-year at 5.20% and the Fed still hiking, duration is a carry-and-rollover call: over the last 3 months long Treasuries were merely flat (TLT +0.10%, IEF +0.36%), while credit paid the price (HYG -1.72%, JNK -1.98%, EMB -1.82%) as spreads widened. Muni ETFs (MUB +0.77%, TFI +0.51%) top the 3-month ranking, and T-bill proxies (SGOV +0.05% 3M) simply clip the coupon with no duration risk.",
    "columns": [
     "#",
     "Ticker",
@@ -866,7 +866,7 @@
   {
    "id": "crypto",
    "title": "Crypto — top 20 by market cap",
-   "note": "BTC $49,511 (−2.0% 7d / −17.8% 30d) sits in a bear stack (price < 50DMA < 200DMA), 48.9% below its 1-year high, and only 11% of tracked alts hold their 200-day average. Regime 25/100 RISK_OFF; funding near baseline (0.0066%/8h) says leverage is washed out rather than crowded, but only 20% of the top 20 are positive over 30 days. Rows marked ≈ use CoinGecko's 200-day change; 1Y is CoinGecko native.",
+   "note": "Crypto regime is RISK_OFF (score 21.2/100): BTC trades at $47,101, below both its 50- and 200-day averages with a falling 200DMA, ~51% below its 1-year high, and only 5% of tracked alts sit above their 200-day averages. BTC is -4.0% over 7 days and -10.2% over 30 days (CoinGecko, Jan 2); perp funding is near baseline (~3.9% annualized) - a broad washout without leverage froth.",
    "columns": [
     "Symbol",
     "Name",
@@ -882,221 +882,221 @@
     [
      "BTC",
      "Bitcoin",
-     "$49,511.00",
-     "-2.7%",
-     "-2.0%",
-     "-17.8%",
-     "-22.1%",
-     "-43.9%",
-     "$996.4B"
+     "$47,101.00",
+     "-4.0%",
+     "-4.0%",
+     "-10.2%",
+     "-26.4%",
+     "-47.6%",
+     "$947.9B"
     ],
     [
      "ETH",
      "Ethereum",
-     "$1,623.53",
-     "-0.7%",
-     "+0.3%",
-     "-4.0%",
-     "-9.0%",
-     "-46.0%",
-     "$198.6B"
+     "$1,499.84",
+     "-6.9%",
+     "-4.4%",
+     "-5.7%",
+     "-16.5%",
+     "-51.8%",
+     "$183.5B"
     ],
     [
      "BNB",
      "BNB",
-     "$464.94",
-     "-1.7%",
-     "-1.7%",
-     "-18.0%",
-     "-21.1%",
-     "-46.2%",
-     "$61.1B"
+     "$448.06",
+     "-3.4%",
+     "-3.5%",
+     "-12.5%",
+     "-23.5%",
+     "-49.3%",
+     "$58.9B"
     ],
     [
      "XRP",
      "XRP",
-     "$0.750645",
-     "-1.1%",
-     "-9.9%",
-     "-20.6%",
-     "-35.1%",
-     "-59.7%",
-     "$47.9B"
+     "$0.718971",
+     "-4.4%",
+     "-10.3%",
+     "-16.2%",
+     "-37.1%",
+     "-63.9%",
+     "$45.8B"
     ],
     [
      "SOL",
      "Solana",
-     "$60.98",
-     "-2.5%",
-     "-2.8%",
-     "-16.3%",
-     "-25.1%",
-     "-51.5%",
-     "$36.4B"
+     "$57.39",
+     "-5.7%",
+     "-3.9%",
+     "-14.8%",
+     "-29.9%",
+     "-56.1%",
+     "$34.3B"
     ],
     [
      "FIGR_HELOC",
      "Figure Heloc",
-     "$1.04",
-     "+1.2%",
-     "-0.2%",
-     "-1.6%",
-     "≈+1.1%",
-     "+1.0%",
-     "$30.0B"
+     "$1.06",
+     "+1.6%",
+     "-0.7%",
+     "+0.0%",
+     "≈+2.7%",
+     "+3.1%",
+     "$30.6B"
     ],
     [
      "TRX",
      "TRON",
-     "$0.287304",
-     "+0.4%",
+     "$0.283991",
+     "-1.0%",
+     "-0.6%",
      "+0.5%",
-     "-2.3%",
-     "-12.7%",
-     "+1.0%",
-     "$27.3B"
-    ],
-    [
-     "ZEC",
-     "Zcash",
-     "$1,022.13",
-     "-3.7%",
-     "+24.0%",
-     "+26.6%",
-     "+121.3%",
-     "+94.6%",
-     "$17.5B"
+     "-13.8%",
+     "-1.0%",
+     "$27.0B"
     ],
     [
      "HYPE",
      "Hyperliquid",
-     "$72.70",
-     "+2.5%",
-     "+2.3%",
-     "+7.2%",
-     "≈+5.4%",
-     "+178.0%",
-     "$17.1B"
+     "$69.71",
+     "-4.6%",
+     "-0.0%",
+     "+7.6%",
+     "≈-5.2%",
+     "+184.5%",
+     "$16.3B"
+    ],
+    [
+     "ZEC",
+     "Zcash",
+     "$914.81",
+     "-11.5%",
+     "+14.8%",
+     "+5.2%",
+     "+102.0%",
+     "+89.4%",
+     "$15.6B"
     ],
     [
      "LEO",
      "LEO Token",
-     "$9.05",
-     "-0.5%",
-     "+2.0%",
-     "-2.5%",
-     "-2.6%",
-     "-5.2%",
+     "$8.98",
+     "-1.2%",
+     "+1.1%",
+     "-0.6%",
+     "-4.4%",
+     "-6.9%",
      "$8.3B"
     ],
     [
      "XMR",
      "Monero",
-     "$402.74",
-     "+1.2%",
-     "+2.4%",
-     "+3.6%",
-     "+22.8%",
-     "-4.6%",
-     "$7.6B"
+     "$389.70",
+     "-2.7%",
+     "-1.1%",
+     "+11.4%",
+     "+20.5%",
+     "-7.2%",
+     "$7.3B"
     ],
     [
      "DOGE",
      "Dogecoin",
-     "$0.046723",
-     "-2.7%",
-     "-8.8%",
-     "-21.4%",
-     "-39.9%",
-     "-61.5%",
-     "$7.3B"
+     "$0.043802",
+     "-5.0%",
+     "-11.0%",
+     "-21.5%",
+     "-42.7%",
+     "-68.6%",
+     "$6.9B"
     ],
     [
      "WBT",
      "WhiteBIT Coin",
-     "$50.56",
-     "-2.2%",
-     "-2.0%",
-     "-17.0%",
-     "-11.7%",
-     "-10.8%",
-     "$6.0B"
+     "$47.79",
+     "-4.6%",
+     "-4.6%",
+     "-11.9%",
+     "-16.9%",
+     "-16.3%",
+     "$5.7B"
     ],
     [
      "LINK",
      "Chainlink",
-     "$7.58",
-     "-2.3%",
-     "-6.1%",
-     "-16.2%",
-     "-5.8%",
-     "-38.8%",
-     "$5.9B"
+     "$7.03",
+     "-6.6%",
+     "-9.5%",
+     "-17.7%",
+     "-12.3%",
+     "-46.9%",
+     "$5.5B"
     ],
     [
      "ADA",
      "Cardano",
-     "$0.129312",
-     "-0.8%",
-     "-3.4%",
-     "-13.7%",
-     "-31.7%",
-     "-62.3%",
-     "$4.9B"
+     "$0.118973",
+     "-6.8%",
+     "-6.1%",
+     "-14.1%",
+     "-35.4%",
+     "-69.3%",
+     "$4.5B"
     ],
     [
      "CC",
      "Canton",
-     "$0.101648",
-     "-1.6%",
-     "+22.8%",
-     "+32.1%",
-     "≈-38.4%",
-     "-41.9%",
-     "$4.1B"
+     "$0.098705",
+     "-2.3%",
+     "+11.0%",
+     "+37.5%",
+     "≈-39.0%",
+     "-34.9%",
+     "$4.0B"
     ],
     [
      "XLM",
      "Stellar",
-     "$0.107891",
-     "-1.6%",
-     "-10.8%",
-     "-13.0%",
-     "-46.8%",
-     "-47.6%",
-     "$3.9B"
+     "$0.102508",
+     "-5.1%",
+     "-11.1%",
+     "-12.1%",
+     "-48.7%",
+     "-52.9%",
+     "$3.7B"
     ],
     [
      "BCH",
      "Bitcoin Cash",
-     "$185.61",
-     "-1.8%",
-     "-2.1%",
-     "-12.8%",
-     "-23.9%",
-     "-68.9%",
-     "$3.7B"
+     "$178.65",
+     "-3.3%",
+     "-3.5%",
+     "-12.6%",
+     "-26.1%",
+     "-70.8%",
+     "$3.6B"
     ],
     [
      "NEAR",
      "NEAR Protocol",
-     "$2.70",
-     "+1.7%",
-     "+18.5%",
-     "-13.9%",
-     "+34.3%",
-     "+76.1%",
-     "$3.6B"
+     "$2.55",
+     "-5.2%",
+     "+14.7%",
+     "-25.1%",
+     "+24.5%",
+     "+53.1%",
+     "$3.4B"
     ],
     [
      "LTC",
      "Litecoin",
-     "$40.09",
-     "-3.5%",
-     "-5.6%",
-     "-5.8%",
-     "-12.3%",
-     "-48.6%",
+     "$39.35",
+     "-2.9%",
+     "-5.7%",
+     "-1.5%",
+     "-12.2%",
+     "-51.4%",
      "$3.1B"
     ]
    ]
